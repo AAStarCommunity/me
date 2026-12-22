@@ -11,6 +11,8 @@
 **PhD Candidate in Digital Innovation**  
 **Chiang Mai University, Thailand**
 
+Dedicated to leveraging technology—spanning AI, blockchain, and digital public goods—to enhance the well-being of digital life.
+
 ---
 
 ### **Contact Information**

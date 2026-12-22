@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EDUAI A4 One-Pager | iDoris AI</title>
+    <style>
+        @page { size: A4 portrait; margin: 10mm; }
+        * { box-sizing: border-box; }
+        html, body {
+            margin: 0;
+            padding: 0;
+            background: #e8eef5;
+            color: #1a202c;
+            font-family: "Open Sans", "Noto Sans", "WenQuanYi Micro Hei", Arial, sans-serif;
+        }
+        .toolbar {
+            max-width: 190mm;
+            margin: 12px auto 8px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 8px;
+        }
+        .toolbar button, .toolbar a {
+            border: 1px solid #cbd5e0;
+            background: #fff;
+            color: #2c5282;
+            border-radius: 6px;
+            padding: 6px 10px;
+            font-size: 13px;
+            cursor: pointer;
+            text-decoration: none;
+        }
+        .toolbar .print-btn {
+            background: #2c5282;
+            color: #fff;
+            border-color: #2c5282;
+            font-weight: 700;
+        }
+        .sheet {
+            width: 190mm;
+            height: 277mm;
+            margin: 0 auto 16px;
+            background: #fff;
+            padding: 0;
+            overflow: hidden;
+            display: flex;
+            flex-direction: column;
+            box-shadow: 0 8px 24px rgba(0,0,0,0.08);
+        }
+        .lang-zh { display: none; }
+        body.zh .lang-en { display: none; }
+        body.zh .lang-zh { display: block; }
+        body.zh .sheet { font-family: "Noto Sans SC", "WenQuanYi Micro Hei", "Open Sans", sans-serif; }
+        header.hero {
+            background: #1a365d;
+            color: #fff;
+            padding: 11px 12px 10px;
+        }
+        .kicker {
+            font-size: 10px;
+            letter-spacing: 0.08em;
+            text-transform: uppercase;
+            opacity: 0.85;
+            margin: 0 0 3px;
+        }
+        h1 {
+            font-size: 20px;
+            line-height: 1.18;
+            margin: 0 0 4px;
+        }
+        .subtitle {
+            margin: 0;
+            font-size: 12px;
+            line-height: 1.35;
+            color: #e2e8f0;
+        }
+        .founder {
+            margin: 5px 0 0;
+            font-size: 10.5px;
+            color: #bee3f8;
+        }
+        .body { padding: 12px 12px 10px; flex: 1; display: flex; flex-direction: column; gap: 14px; }
+        h2 {
+            margin: 0 0 6px;
+            font-size: 12.5px;
+            color: #1a365d;
+            border-bottom: 1px solid #e2e8f0;
+            padding-bottom: 3px;
+        }
+        .stages {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 7px;
+        }
+        .stage {
+            border: 1px solid #e2e8f0;
+            border-top: 3px solid #2b6cb0;
+            border-radius: 4px;
+            padding: 8px 8px 9px;
+            min-height: 122px;
+        }
+        .stage .code { font-size: 10px; color: #2b6cb0; font-weight: 700; }
+        .stage h3 { margin: 2px 0; font-size: 12.5px; }
+        .stage .meta { font-size: 10.5px; color: #4a5568; margin-bottom: 4px; }
+        .stage p { margin: 0; font-size: 10.5px; line-height: 1.35; }
+        .augment {
+            margin: 7px 0 0;
+            font-size: 11.5px;
+            background: #ebf8ff;
+            padding: 6px 8px;
+            border-radius: 4px;
+        }
+        .pills { display: flex; flex-wrap: wrap; gap: 5px; }
+        .pill {
+            font-size: 10.5px;
+            background: #edf2f7;
+            border-radius: 10px;
+            padding: 3px 8px;
+        }
+        .two {
+            display: grid;
+            grid-template-columns: 1.15fr 0.85fr;
+            gap: 10px;
+        }
+        ul { margin: 0; padding-left: 16px; }
+        li { font-size: 11.5px; line-height: 1.5; margin-bottom: 7px; }
+        .pilot {
+            background: #fffbeb;
+            border: 1px solid #f6e05e;
+            border-radius: 4px;
+            padding: 8px 10px;
+        }
+        .pilot p { margin: 0; font-size: 11.5px; line-height: 1.45; }
+        footer.foot {
+            margin-top: auto;
+            border-top: 1px solid #e2e8f0;
+            padding: 8px 12px 10px;
+            display: grid;
+            grid-template-columns: 1fr 100px;
+            gap: 8px;
+            align-items: center;
+        }
+        .foot p { margin: 0 0 3px; font-size: 11px; }
+        .qr svg { width: 94px; height: 94px; display: block; }
+        .qr span { display: block; font-size: 8.5px; color: #4a5568; text-align: center; margin-top: 2px; }
+        @media print {
+            html, body { background: #fff; }
+            .toolbar { display: none !important; }
+            .sheet {
+                width: auto;
+                height: 277mm;
+                max-height: 277mm;
+                margin: 0;
+                box-shadow: none;
+            }
+        }
+        @media screen and (max-width: 800px) {
+            .sheet, .toolbar { width: calc(100% - 16px); }
+            .sheet { height: auto; min-height: 0; }
+            .stages, .two, footer.foot { grid-template-columns: 1fr; }
+        }
+    </style>
+</head>
+<body>
+    <div class="toolbar no-print">
+        <div>
+            <button type="button" onclick="setLang('en')">EN</button>
+            <button type="button" onclick="setLang('zh')">中文</button>
+            <a href="eduai-expo.html">Expo page</a>
+            <a href="idoris.html">Profile</a>
+        </div>
+        <button type="button" class="print-btn" onclick="window.print()">Print / Save as PDF</button>
+    </div>
+
+    <article class="sheet">
+        <header class="hero">
+            <div class="lang-en">
+                <p class="kicker">EDUAI by iDoris AI</p>
+                <h1>AI Literacy Curriculum, Teacher Certification &amp; Compliance-First Framework</h1>
+                <p class="subtitle">For international schools in Thailand and Southeast Asia</p>
+                <p class="founder">Huifeng “Jason” Jiao · PhD Candidate, Chiang Mai University · Former M3 at JD.com &amp; P9 at Schoolpal</p>
+            </div>
+            <div class="lang-zh">
+                <p class="kicker">iDoris AI 旗下 EDUAI</p>
+                <h1>面向国际学校的 AI 素养课程、教师认证与合规优先框架</h1>
+                <p class="subtitle">服务泰国及东南亚国际学校</p>
+                <p class="founder">焦会峰 Jason Jiao · 清迈大学数字创新博士候选人 · 曾任京东 M3、Schoolpal P9</p>
+            </div>
+        </header>
+
+        <div class="body">
+            <section>
+                <div class="lang-en">
+                    <h2>4-Stage “Driving Licence” Curriculum (T/L/P/B)</h2>
+                    <div class="stages">
+                        <div class="stage"><div class="code">T · Touching</div><h3>L1 AI Learner Permit</h3><div class="meta">10 hours</div><p>Hands-on AI literacy fundamentals and safe classroom use.</p></div>
+                        <div class="stage"><div class="code">L · Learning</div><h3>L2 AI Licence</h3><div class="meta">36 hours / 16 weeks</div><p>Structured problem solving and AI collaboration.</p></div>
+                        <div class="stage"><div class="code">P · Practicing</div><h3>L3 Road Log</h3><div class="meta">60–90 hours</div><p>Real-world projects with internal and external client acceptance loops.</p></div>
+                        <div class="stage"><div class="code">B · Building</div><h3>L4 Builder Portfolio</h3><div class="meta">120–200 hours</div><p>Vibe coding and building real AI-powered applications.</p></div>
+                    </div>
+                    <p class="augment"><strong>Augment:</strong> humans set direction, AI provides leverage.</p>
+                </div>
+                <div class="lang-zh">
+                    <h2>四阶段“驾照”课程（T/L/P/B）</h2>
+                    <div class="stages">
+                        <div class="stage"><div class="code">T · 接触</div><h3>L1 AI 学员许可证</h3><div class="meta">10 小时</div><p>动手实践的 AI 素养基础与安全课堂使用。</p></div>
+                        <div class="stage"><div class="code">L · 学习</div><h3>L2 AI 驾照</h3><div class="meta">36 小时 / 16 周</div><p>结构化问题解决与 AI 协作。</p></div>
+                        <div class="stage"><div class="code">P · 实践</div><h3>L3 道路日志</h3><div class="meta">60–90 小时</div><p>真实项目执行，含内部与外部客户验收闭环。</p></div>
+                        <div class="stage"><div class="code">B · 构建</div><h3>L4 构建者作品集</h3><div class="meta">120–200 小时</div><p>氛围编程并构建真实的 AI 应用。</p></div>
+                    </div>
+                    <p class="augment"><strong>增强：</strong>人类设定方向，AI 提供杠杆。</p>
+                </div>
+            </section>
+
+            <section>
+                <div class="lang-en">
+                    <h2>Standards Alignment</h2>
+                    <div class="pills">
+                        <span class="pill">UNESCO</span>
+                        <span class="pill">OECD/EC AI Literacy 2026</span>
+                        <span class="pill">IB</span>
+                        <span class="pill">Cambridge</span>
+                        <span class="pill">ISTE</span>
+                        <span class="pill">Thai IPST CS085</span>
+                        <span class="pill">Thai PDPA</span>
+                    </div>
+                </div>
+                <div class="lang-zh">
+                    <h2>标准对齐</h2>
+                    <div class="pills">
+                        <span class="pill">UNESCO</span>
+                        <span class="pill">OECD/EC AI Literacy 2026</span>
+                        <span class="pill">IB</span>
+                        <span class="pill">Cambridge</span>
+                        <span class="pill">ISTE</span>
+                        <span class="pill">泰国 IPST CS085</span>
+                        <span class="pill">泰国 PDPA</span>
+                    </div>
+                </div>
+            </section>
+
+            <section class="two">
+                <div class="lang-en">
+                    <h2>School-Ready Delivery &amp; Compliance Package</h2>
+                    <ul>
+                        <li>Mandatory teacher certification training, 3–7 days, so school teachers can teach independently.</li>
+                        <li>Compliance Framework Package, 3 documents: Thai PDPA parental consent template, school DPA, and school AI &amp; academic integrity policy.</li>
+                        <li>4 minor-safety guardrails: PII protection, unsafe-content blocking and teacher alerts, zero-data-retention routing, and audit logs.</li>
+                        <li>Annual local coaching and review support.</li>
+                    </ul>
+                </div>
+                <div class="lang-zh">
+                    <h2>面向学校的交付与合规方案</h2>
+                    <ul>
+                        <li>必修教师认证培训 3–7 天，使学校教师能够独立授课。</li>
+                        <li>合规框架方案，含 3 份文件：泰国 PDPA 家长同意模板、学校 DPA、学校 AI 与学术诚信政策。</li>
+                        <li>4 项未成年人安全护栏：PII 保护、不安全内容拦截与教师提醒、零数据保留路由、审计日志。</li>
+                        <li>年度本地辅导与复盘支持。</li>
+                    </ul>
+                </div>
+                <div class="pilot">
+                    <div class="lang-en">
+                        <h2>2027 Q1 Founding Pilot Invitation</h2>
+                        <p>EDUAI is pre-pilot. We are selecting 1–2 founding international schools in Chiang Mai / Bangkok for a free 10-hour Touching pilot. This invitation does not claim existing paying schools or completed classroom deployments.</p>
+                    </div>
+                    <div class="lang-zh">
+                        <h2>2027 年第一季度创始试点邀请</h2>
+                        <p>EDUAI 目前处于试点前阶段。我们正在清迈 / 曼谷遴选 1–2 所创始国际学校，开展免费 10 小时 Touching 试点。本邀请不代表已有付费学校或已完成课堂部署。</p>
+                    </div>
+                </div>
+            </section>
+        </div>
+
+        <footer class="foot">
+            <div>
+                <div class="lang-en">
+                    <p><strong>Contact:</strong> jason@idoris.ai</p>
+                    <p>Curriculum: https://edu.idoris.ai</p>
+                    <p>Founder profile: https://jhfnetboy.pages.dev</p>
+                    <p>Scan the QR code for a 30-second overview and free school workshop booking.</p>
+                </div>
+                <div class="lang-zh">
+                    <p><strong>联系：</strong>jason@idoris.ai</p>
+                    <p>课程网站：https://edu.idoris.ai</p>
+                    <p>创始人主页：https://jhfnetboy.pages.dev</p>
+                    <p>扫描二维码查看 30 秒概览并预约免费学校工作坊。</p>
+                </div>
+            </div>
+            <div class="qr" aria-label="QR code to EDUAI expo page">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 37 37" width="100%" height="100%" role="img" aria-label="QR code linking to https://jhfnetboy.pages.dev/eduai-expo.html" shape-rendering="crispEdges"><rect width="37" height="37" fill="#ffffff"/><rect x="2" y="2" width="7" height="1" fill="#1a365d"/><rect x="10" y="2" width="2" height="1" fill="#1a365d"/><rect x="13" y="2" width="4" height="1" fill="#1a365d"/><rect x="19" y="2" width="7" height="1" fill="#1a365d"/><rect x="28" y="2" width="7" height="1" fill="#1a365d"/><rect x="2" y="3" width="1" height="1" fill="#1a365d"/><rect x="8" y="3" width="1" height="1" fill="#1a365d"/><rect x="11" y="3" width="1" height="1" fill="#1a365d"/><rect x="14" y="3" width="6" height="1" fill="#1a365d"/><rect x="22" y="3" width="2" height="1" fill="#1a365d"/><rect x="28" y="3" width="1" height="1" fill="#1a365d"/><rect x="34" y="3" width="1" height="1" fill="#1a365d"/><rect x="2" y="4" width="1" height="1" fill="#1a365d"/><rect x="4" y="4" width="3" height="1" fill="#1a365d"/><rect x="8" y="4" width="1" height="1" fill="#1a365d"/><rect x="16" y="4" width="8" height="1" fill="#1a365d"/><rect x="28" y="4" width="1" height="1" fill="#1a365d"/><rect x="30" y="4" width="3" height="1" fill="#1a365d"/><rect x="34" y="4" width="1" height="1" fill="#1a365d"/><rect x="2" y="5" width="1" height="1" fill="#1a365d"/><rect x="4" y="5" width="3" height="1" fill="#1a365d"/><rect x="8" y="5" width="1" height="1" fill="#1a365d"/><rect x="13" y="5" width="1" height="1" fill="#1a365d"/><rect x="15" y="5" width="1" height="1" fill="#1a365d"/><rect x="17" y="5" width="1" height="1" fill="#1a365d"/><rect x="24" y="5" width="1" height="1" fill="#1a365d"/><rect x="28" y="5" width="1" height="1" fill="#1a365d"/><rect x="30" y="5" width="3" height="1" fill="#1a365d"/><rect x="34" y="5" width="1" height="1" fill="#1a365d"/><rect x="2" y="6" width="1" height="1" fill="#1a365d"/><rect x="4" y="6" width="3" height="1" fill="#1a365d"/><rect x="8" y="6" width="1" height="1" fill="#1a365d"/><rect x="10" y="6" width="5" height="1" fill="#1a365d"/><rect x="18" y="6" width="1" height="1" fill="#1a365d"/><rect x="20" y="6" width="1" height="1" fill="#1a365d"/><rect x="23" y="6" width="1" height="1" fill="#1a365d"/><rect x="25" y="6" width="1" height="1" fill="#1a365d"/><rect x="28" y="6" width="1" height="1" fill="#1a365d"/><rect x="30" y="6" width="3" height="1" fill="#1a365d"/><rect x="34" y="6" width="1" height="1" fill="#1a365d"/><rect x="2" y="7" width="1" height="1" fill="#1a365d"/><rect x="8" y="7" width="1" height="1" fill="#1a365d"/><rect x="10" y="7" width="5" height="1" fill="#1a365d"/><rect x="23" y="7" width="2" height="1" fill="#1a365d"/><rect x="26" y="7" width="1" height="1" fill="#1a365d"/><rect x="28" y="7" width="1" height="1" fill="#1a365d"/><rect x="34" y="7" width="1" height="1" fill="#1a365d"/><rect x="2" y="8" width="7" height="1" fill="#1a365d"/><rect x="10" y="8" width="1" height="1" fill="#1a365d"/><rect x="12" y="8" width="1" height="1" fill="#1a365d"/><rect x="14" y="8" width="1" height="1" fill="#1a365d"/><rect x="16" y="8" width="1" height="1" fill="#1a365d"/><rect x="18" y="8" width="1" height="1" fill="#1a365d"/><rect x="20" y="8" width="1" height="1" fill="#1a365d"/><rect x="22" y="8" width="1" height="1" fill="#1a365d"/><rect x="24" y="8" width="1" height="1" fill="#1a365d"/><rect x="26" y="8" width="1" height="1" fill="#1a365d"/><rect x="28" y="8" width="7" height="1" fill="#1a365d"/><rect x="11" y="9" width="3" height="1" fill="#1a365d"/><rect x="15" y="9" width="2" height="1" fill="#1a365d"/><rect x="23" y="9" width="1" height="1" fill="#1a365d"/><rect x="26" y="9" width="1" height="1" fill="#1a365d"/><rect x="3" y="10" width="7" height="1" fill="#1a365d"/><rect x="11" y="10" width="2" height="1" fill="#1a365d"/><rect x="14" y="10" width="1" height="1" fill="#1a365d"/><rect x="17" y="10" width="1" height="1" fill="#1a365d"/><rect x="19" y="10" width="1" height="1" fill="#1a365d"/><rect x="24" y="10" width="3" height="1" fill="#1a365d"/><rect x="29" y="10" width="2" height="1" fill="#1a365d"/><rect x="34" y="10" width="1" height="1" fill="#1a365d"/><rect x="2" y="11" width="3" height="1" fill="#1a365d"/><rect x="7" y="11" width="1" height="1" fill="#1a365d"/><rect x="9" y="11" width="2" height="1" fill="#1a365d"/><rect x="13" y="11" width="1" height="1" fill="#1a365d"/><rect x="15" y="11" width="1" height="1" fill="#1a365d"/><rect x="21" y="11" width="2" height="1" fill="#1a365d"/><rect x="25" y="11" width="1" height="1" fill="#1a365d"/><rect x="28" y="11" width="2" height="1" fill="#1a365d"/><rect x="31" y="11" width="2" height="1" fill="#1a365d"/><rect x="34" y="11" width="1" height="1" fill="#1a365d"/><rect x="2" y="12" width="1" height="1" fill="#1a365d"/><rect x="4" y="12" width="1" height="1" fill="#1a365d"/><rect x="7" y="12" width="6" height="1" fill="#1a365d"/><rect x="14" y="12" width="1" height="1" fill="#1a365d"/><rect x="16" y="12" width="3" height="1" fill="#1a365d"/><rect x="20" y="12" width="1" height="1" fill="#1a365d"/><rect x="22" y="12" width="1" height="1" fill="#1a365d"/><rect x="24" y="12" width="1" height="1" fill="#1a365d"/><rect x="26" y="12" width="2" height="1" fill="#1a365d"/><rect x="30" y="12" width="1" height="1" fill="#1a365d"/><rect x="32" y="12" width="2" height="1" fill="#1a365d"/><rect x="3" y="13" width="3" height="1" fill="#1a365d"/><rect x="7" y="13" width="1" height="1" fill="#1a365d"/><rect x="10" y="13" width="1" height="1" fill="#1a365d"/><rect x="12" y="13" width="6" height="1" fill="#1a365d"/><rect x="23" y="13" width="3" height="1" fill="#1a365d"/><rect x="27" y="13" width="1" height="1" fill="#1a365d"/><rect x="30" y="13" width="3" height="1" fill="#1a365d"/><rect x="7" y="14" width="3" height="1" fill="#1a365d"/><rect x="11" y="14" width="3" height="1" fill="#1a365d"/><rect x="20" y="14" width="1" height="1" fill="#1a365d"/><rect x="25" y="14" width="1" height="1" fill="#1a365d"/><rect x="27" y="14" width="1" height="1" fill="#1a365d"/><rect x="30" y="14" width="2" height="1" fill="#1a365d"/><rect x="33" y="14" width="1" height="1" fill="#1a365d"/><rect x="2" y="15" width="1" height="1" fill="#1a365d"/><rect x="4" y="15" width="1" height="1" fill="#1a365d"/><rect x="7" y="15" width="1" height="1" fill="#1a365d"/><rect x="10" y="15" width="4" height="1" fill="#1a365d"/><rect x="15" y="15" width="3" height="1" fill="#1a365d"/><rect x="23" y="15" width="1" height="1" fill="#1a365d"/><rect x="25" y="15" width="1" height="1" fill="#1a365d"/><rect x="28" y="15" width="1" height="1" fill="#1a365d"/><rect x="31" y="15" width="4" height="1" fill="#1a365d"/><rect x="2" y="16" width="1" height="1" fill="#1a365d"/><rect x="6" y="16" width="1" height="1" fill="#1a365d"/><rect x="8" y="16" width="1" height="1" fill="#1a365d"/><rect x="11" y="16" width="2" height="1" fill="#1a365d"/><rect x="17" y="16" width="1" height="1" fill="#1a365d"/><rect x="27" y="16" width="3" height="1" fill="#1a365d"/><rect x="31" y="16" width="3" height="1" fill="#1a365d"/><rect x="3" y="17" width="2" height="1" fill="#1a365d"/><rect x="9" y="17" width="2" height="1" fill="#1a365d"/><rect x="12" y="17" width="2" height="1" fill="#1a365d"/><rect x="17" y="17" width="1" height="1" fill="#1a365d"/><rect x="19" y="17" width="1" height="1" fill="#1a365d"/><rect x="22" y="17" width="2" height="1" fill="#1a365d"/><rect x="27" y="17" width="2" height="1" fill="#1a365d"/><rect x="31" y="17" width="2" height="1" fill="#1a365d"/><rect x="4" y="18" width="2" height="1" fill="#1a365d"/><rect x="7" y="18" width="6" height="1" fill="#1a365d"/><rect x="16" y="18" width="1" height="1" fill="#1a365d"/><rect x="18" y="18" width="1" height="1" fill="#1a365d"/><rect x="20" y="18" width="2" height="1" fill="#1a365d"/><rect x="24" y="18" width="1" height="1" fill="#1a365d"/><rect x="26" y="18" width="2" height="1" fill="#1a365d"/><rect x="29" y="18" width="3" height="1" fill="#1a365d"/><rect x="34" y="18" width="1" height="1" fill="#1a365d"/><rect x="5" y="19" width="3" height="1" fill="#1a365d"/><rect x="10" y="19" width="1" height="1" fill="#1a365d"/><rect x="12" y="19" width="2" height="1" fill="#1a365d"/><rect x="17" y="19" width="2" height="1" fill="#1a365d"/><rect x="20" y="19" width="3" height="1" fill="#1a365d"/><rect x="25" y="19" width="1" height="1" fill="#1a365d"/><rect x="28" y="19" width="2" height="1" fill="#1a365d"/><rect x="31" y="19" width="2" height="1" fill="#1a365d"/><rect x="34" y="19" width="1" height="1" fill="#1a365d"/><rect x="3" y="20" width="2" height="1" fill="#1a365d"/><rect x="6" y="20" width="1" height="1" fill="#1a365d"/><rect x="8" y="20" width="1" height="1" fill="#1a365d"/><rect x="15" y="20" width="1" height="1" fill="#1a365d"/><rect x="18" y="20" width="1" height="1" fill="#1a365d"/><rect x="24" y="20" width="1" height="1" fill="#1a365d"/><rect x="26" y="20" width="1" height="1" fill="#1a365d"/><rect x="29" y="20" width="2" height="1" fill="#1a365d"/><rect x="32" y="20" width="2" height="1" fill="#1a365d"/><rect x="6" y="21" width="1" height="1" fill="#1a365d"/><rect x="9" y="21" width="1" height="1" fill="#1a365d"/><rect x="11" y="21" width="2" height="1" fill="#1a365d"/><rect x="15" y="21" width="1" height="1" fill="#1a365d"/><rect x="17" y="21" width="1" height="1" fill="#1a365d"/><rect x="20" y="21" width="1" height="1" fill="#1a365d"/><rect x="23" y="21" width="1" height="1" fill="#1a365d"/><rect x="25" y="21" width="1" height="1" fill="#1a365d"/><rect x="27" y="21" width="1" height="1" fill="#1a365d"/><rect x="29" y="21" width="4" height="1" fill="#1a365d"/><rect x="34" y="21" width="1" height="1" fill="#1a365d"/><rect x="2" y="22" width="1" height="1" fill="#1a365d"/><rect x="4" y="22" width="1" height="1" fill="#1a365d"/><rect x="6" y="22" width="1" height="1" fill="#1a365d"/><rect x="8" y="22" width="1" height="1" fill="#1a365d"/><rect x="10" y="22" width="1" height="1" fill="#1a365d"/><rect x="12" y="22" width="1" height="1" fill="#1a365d"/><rect x="14" y="22" width="1" height="1" fill="#1a365d"/><rect x="17" y="22" width="2" height="1" fill="#1a365d"/><rect x="20" y="22" width="1" height="1" fill="#1a365d"/><rect x="24" y="22" width="1" height="1" fill="#1a365d"/><rect x="26" y="22" width="2" height="1" fill="#1a365d"/><rect x="29" y="22" width="3" height="1" fill="#1a365d"/><rect x="33" y="22" width="2" height="1" fill="#1a365d"/><rect x="2" y="23" width="1" height="1" fill="#1a365d"/><rect x="11" y="23" width="2" height="1" fill="#1a365d"/><rect x="14" y="23" width="2" height="1" fill="#1a365d"/><rect x="19" y="23" width="1" height="1" fill="#1a365d"/><rect x="21" y="23" width="2" height="1" fill="#1a365d"/><rect x="25" y="23" width="1" height="1" fill="#1a365d"/><rect x="28" y="23" width="1" height="1" fill="#1a365d"/><rect x="31" y="23" width="2" height="1" fill="#1a365d"/><rect x="34" y="23" width="1" height="1" fill="#1a365d"/><rect x="2" y="24" width="1" height="1" fill="#1a365d"/><rect x="4" y="24" width="1" height="1" fill="#1a365d"/><rect x="8" y="24" width="1" height="1" fill="#1a365d"/><rect x="10" y="24" width="1" height="1" fill="#1a365d"/><rect x="14" y="24" width="1" height="1" fill="#1a365d"/><rect x="16" y="24" width="1" height="1" fill="#1a365d"/><rect x="19" y="24" width="2" height="1" fill="#1a365d"/><rect x="22" y="24" width="1" height="1" fill="#1a365d"/><rect x="24" y="24" width="1" height="1" fill="#1a365d"/><rect x="28" y="24" width="1" height="1" fill="#1a365d"/><rect x="33" y="24" width="1" height="1" fill="#1a365d"/><rect x="2" y="25" width="1" height="1" fill="#1a365d"/><rect x="5" y="25" width="1" height="1" fill="#1a365d"/><rect x="7" y="25" width="1" height="1" fill="#1a365d"/><rect x="9" y="25" width="2" height="1" fill="#1a365d"/><rect x="12" y="25" width="1" height="1" fill="#1a365d"/><rect x="14" y="25" width="5" height="1" fill="#1a365d"/><rect x="22" y="25" width="3" height="1" fill="#1a365d"/><rect x="28" y="25" width="1" height="1" fill="#1a365d"/><rect x="32" y="25" width="3" height="1" fill="#1a365d"/><rect x="2" y="26" width="1" height="1" fill="#1a365d"/><rect x="6" y="26" width="3" height="1" fill="#1a365d"/><rect x="10" y="26" width="4" height="1" fill="#1a365d"/><rect x="20" y="26" width="3" height="1" fill="#1a365d"/><rect x="24" y="26" width="7" height="1" fill="#1a365d"/><rect x="34" y="26" width="1" height="1" fill="#1a365d"/><rect x="10" y="27" width="1" height="1" fill="#1a365d"/><rect x="13" y="27" width="2" height="1" fill="#1a365d"/><rect x="16" y="27" width="3" height="1" fill="#1a365d"/><rect x="20" y="27" width="3" height="1" fill="#1a365d"/><rect x="24" y="27" width="1" height="1" fill="#1a365d"/><rect x="26" y="27" width="1" height="1" fill="#1a365d"/><rect x="30" y="27" width="1" height="1" fill="#1a365d"/><rect x="32" y="27" width="1" height="1" fill="#1a365d"/><rect x="34" y="27" width="1" height="1" fill="#1a365d"/><rect x="2" y="28" width="7" height="1" fill="#1a365d"/><rect x="10" y="28" width="2" height="1" fill="#1a365d"/><rect x="13" y="28" width="2" height="1" fill="#1a365d"/><rect x="18" y="28" width="2" height="1" fill="#1a365d"/><rect x="23" y="28" width="1" height="1" fill="#1a365d"/><rect x="25" y="28" width="2" height="1" fill="#1a365d"/><rect x="28" y="28" width="1" height="1" fill="#1a365d"/><rect x="30" y="28" width="1" height="1" fill="#1a365d"/><rect x="32" y="28" width="1" height="1" fill="#1a365d"/><rect x="2" y="29" width="1" height="1" fill="#1a365d"/><rect x="8" y="29" width="1" height="1" fill="#1a365d"/><rect x="10" y="29" width="1" height="1" fill="#1a365d"/><rect x="12" y="29" width="1" height="1" fill="#1a365d"/><rect x="19" y="29" width="5" height="1" fill="#1a365d"/><rect x="25" y="29" width="2" height="1" fill="#1a365d"/><rect x="30" y="29" width="5" height="1" fill="#1a365d"/><rect x="2" y="30" width="1" height="1" fill="#1a365d"/><rect x="4" y="30" width="3" height="1" fill="#1a365d"/><rect x="8" y="30" width="1" height="1" fill="#1a365d"/><rect x="10" y="30" width="5" height="1" fill="#1a365d"/><rect x="16" y="30" width="1" height="1" fill="#1a365d"/><rect x="19" y="30" width="3" height="1" fill="#1a365d"/><rect x="24" y="30" width="1" height="1" fill="#1a365d"/><rect x="26" y="30" width="6" height="1" fill="#1a365d"/><rect x="2" y="31" width="1" height="1" fill="#1a365d"/><rect x="4" y="31" width="3" height="1" fill="#1a365d"/><rect x="8" y="31" width="1" height="1" fill="#1a365d"/><rect x="10" y="31" width="1" height="1" fill="#1a365d"/><rect x="14" y="31" width="1" height="1" fill="#1a365d"/><rect x="16" y="31" width="1" height="1" fill="#1a365d"/><rect x="18" y="31" width="1" height="1" fill="#1a365d"/><rect x="21" y="31" width="2" height="1" fill="#1a365d"/><rect x="24" y="31" width="1" height="1" fill="#1a365d"/><rect x="26" y="31" width="2" height="1" fill="#1a365d"/><rect x="30" y="31" width="2" height="1" fill="#1a365d"/><rect x="34" y="31" width="1" height="1" fill="#1a365d"/><rect x="2" y="32" width="1" height="1" fill="#1a365d"/><rect x="4" y="32" width="3" height="1" fill="#1a365d"/><rect x="8" y="32" width="1" height="1" fill="#1a365d"/><rect x="10" y="32" width="2" height="1" fill="#1a365d"/><rect x="14" y="32" width="2" height="1" fill="#1a365d"/><rect x="17" y="32" width="2" height="1" fill="#1a365d"/><rect x="23" y="32" width="1" height="1" fill="#1a365d"/><rect x="28" y="32" width="2" height="1" fill="#1a365d"/><rect x="31" y="32" width="1" height="1" fill="#1a365d"/><rect x="2" y="33" width="1" height="1" fill="#1a365d"/><rect x="8" y="33" width="1" height="1" fill="#1a365d"/><rect x="10" y="33" width="6" height="1" fill="#1a365d"/><rect x="17" y="33" width="4" height="1" fill="#1a365d"/><rect x="22" y="33" width="3" height="1" fill="#1a365d"/><rect x="28" y="33" width="1" height="1" fill="#1a365d"/><rect x="30" y="33" width="3" height="1" fill="#1a365d"/><rect x="2" y="34" width="7" height="1" fill="#1a365d"/><rect x="11" y="34" width="1" height="1" fill="#1a365d"/><rect x="13" y="34" width="7" height="1" fill="#1a365d"/><rect x="26" y="34" width="2" height="1" fill="#1a365d"/><rect x="29" y="34" width="1" height="1" fill="#1a365d"/><rect x="33" y="34" width="1" height="1" fill="#1a365d"/></svg>
+                <span>jhfnetboy.pages.dev/eduai-expo.html</span>
+            </div>
+        </footer>
+    </article>
+
+    <script>
+        function setLang(lang) {
+            document.body.classList.toggle('zh', lang === 'zh');
+            document.documentElement.lang = lang === 'zh' ? 'zh-CN' : 'en';
+        }
+        if (new URLSearchParams(location.search).get('lang') === 'zh') setLang('zh');
+    </script>
+</body>
+</html>
