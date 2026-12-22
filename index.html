@@ -157,6 +157,24 @@
             background-color: #2b6cb0;
             text-decoration: none;
         }
+        .venture-strip {
+            max-width: 1000px;
+            margin: 16px auto 0;
+            background: #1a365d;
+            color: #ffffff;
+            padding: 10px 18px;
+            border-radius: 8px;
+            font-size: 0.92rem;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px 14px;
+            align-items: center;
+        }
+        .venture-strip a {
+            color: #ffffff;
+            text-decoration: underline;
+            font-weight: 600;
+        }
         .current-focus {
             background: linear-gradient(135deg, #1a365d 0%, #2b6cb0 100%);
             color: #ffffff;
@@ -223,8 +241,14 @@
         @media (max-width: 768px) {
             .container {
                 flex-direction: column;
-                padding: 30px 20px;
+                padding: 24px 20px 30px;
                 margin: 0;
+            }
+            .venture-strip {
+                margin: 52px 12px 0;
+            }
+            .main-content {
+                order: -1;
             }
             .sidebar {
                 flex: none;
@@ -309,10 +333,14 @@
             }
         }
         /* Google Translate clean overrides */
-        .goog-te-banner-frame { display: none !important; }
+        .goog-te-banner-frame,
+        iframe.goog-te-banner-frame,
+        iframe.skiptranslate,
+        .skiptranslate iframe.goog-te-banner-frame { display: none !important; visibility: hidden !important; height: 0 !important; }
         body { top: 0px !important; position: static !important; }
         #goog-gt-tt, .goog-te-balloon-frame { display: none !important; }
         .goog-text-highlight { background: transparent !important; box-shadow: none !important; }
+        .lang-switcher { z-index: 2147483646 !important; }
 
     </style>
 </head>
@@ -326,12 +354,18 @@
 </div>
 <div id="google_translate_element" style="display:none;"></div>
 
+<div class="venture-strip">
+    <span>Current focus:</span>
+    <a href="idoris.html">iDoris AI &amp; EDUAI</a>
+    <a href="https://idoris.ai" target="_blank">idoris.ai ↗</a>
+    <a href="https://edu.idoris.ai" target="_blank">edu.idoris.ai ↗</a>
+</div>
 
 <div class="container">
     <!-- Sidebar / Profile -->
     <aside class="sidebar">
         <img src="jhfnetboy.jpeg" alt="Huifeng (Jason) Jiao" class="profile-img">
-        <h2>Huifeng Jiao</h2>
+        <h2 class="notranslate" translate="no">Huifeng Jiao</h2>
         <p class="title">Founder, iDoris AI<br>PhD Candidate in Digital Innovation<br>Chiang Mai University</p>
         
         <div class="contact-info">
@@ -580,10 +614,25 @@ function updateActiveLangBtn(lang) {
     });
 }
 
+function hideTranslateBanner() {
+    var nodes = document.querySelectorAll('iframe.goog-te-banner-frame, iframe.skiptranslate, .goog-te-banner-frame');
+    nodes.forEach(function(el) {
+        el.style.setProperty('display', 'none', 'important');
+        el.style.setProperty('visibility', 'hidden', 'important');
+        el.style.setProperty('height', '0', 'important');
+    });
+    document.body.style.setProperty('top', '0px', 'important');
+}
+
 document.addEventListener('DOMContentLoaded', function() {
     var m = document.cookie.match(/googtrans=\/[^/]+\/([^;]+)/);
     var currentLang = m ? m[1] : 'en';
     updateActiveLangBtn(currentLang);
+    hideTranslateBanner();
+    var observer = new MutationObserver(hideTranslateBanner);
+    observer.observe(document.documentElement, { childList: true, subtree: true });
+    setTimeout(hideTranslateBanner, 500);
+    setTimeout(hideTranslateBanner, 1500);
 });
 </script>
 <script type="text/javascript" src="//translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
