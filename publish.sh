@@ -1,4 +1,7 @@
 #!/bin/zsh
+# Unmatched globs must not abort the copy. There is no root-level *.png,
+# and zsh nomatch used to fail the whole cp, so the jpegs never shipped.
+setopt NULL_GLOB
 
 # --- Configuration ---
 PROJECT_NAME="jhfnetboy"
@@ -7,18 +10,18 @@ DEPLOY_DIR=".deploy_staging"
 echo "🚀 Preparing deployment for Cloudflare Pages: $PROJECT_NAME..."
 
 # 1. Create a clean staging directory
-rm -rf $DEPLOY_DIR
-mkdir -p $DEPLOY_DIR
+rm -rf "$DEPLOY_DIR"
+mkdir -p "$DEPLOY_DIR/papers"
 
-# 2. Copy only static assets (HTML and images)
-echo "📦 Collecting static assets (HTML and images)..."
-cp *.html $DEPLOY_DIR/ 2>/dev/null
-cp *.jpeg *.jpg *.png $DEPLOY_DIR/ 2>/dev/null
+# 2. Copy static assets. papers/ is linked from the HTML pages.
+echo "📦 Collecting static assets..."
+cp -f *.html *.js *.jpeg *.jpg *.png "$DEPLOY_DIR/"
+cp -f papers/* "$DEPLOY_DIR/papers/"
 
 # 3. Deploy using Wrangler
 # Note: This assumes wrangler is installed and authenticated
 echo "☁️  Uploading to Cloudflare Pages..."
-pnpm dlx wrangler pages deploy $DEPLOY_DIR --project-name $PROJECT_NAME
+pnpm dlx wrangler pages deploy "$DEPLOY_DIR" --project-name "$PROJECT_NAME"
 
 # 4. Cleanup
 echo "🧹 Cleaning up..."
