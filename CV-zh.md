@@ -7,6 +7,7 @@
 </div>
 
 ## **焦会峰 (Jason Jiao)**
+**iDoris AI 创始人**  
 **数字创新博士研究生**  
 **泰国清迈大学**
 
@@ -14,7 +15,11 @@
 
 ### **联系方式**
 - **邮箱：** jhfnetboy@gmail.com
+- **iDoris AI / EDUAI：** [jason@idoris.ai](mailto:jason@idoris.ai)
+- **iDoris AI：** [idoris.ai](https://idoris.ai)
+- **EDUAI：** [edu.idoris.ai](https://edu.idoris.ai)
 - **GitHub：** [github.com/jhfnetboy](https://github.com/jhfnetboy)
+- **X：** [@jhfnetboy](https://x.com/jhfnetboy)
 - **LinkedIn：** [linkedin.com/in-huifeng-jiao](https://www.linkedin.com/in/huifeng-jiao) 不再维护
 - **研究作品集：** [hackmd.io/@jhfnetboy/BycDc_L6i](https://hackmd.io/@jhfnetboy/BycDc_L6i) 不再维护
 - **个人博客：** [blog.jlab.tech](https://blog.jlab.tech)
@@ -81,6 +86,31 @@
 - 通过[个人博客](https://blog.jlab.tech)定期贡献区块链研究
 - [AAStar Notion](https://cmuba.notion.site/Research-list-f4e428658b5e4d309cf37be58ff02b7d)上的开源研究文档
 - 在 DApp Learning、SeeDAO 和 AAStar 平台的社区研究贡献
+
+---
+
+### **当前创业项目**
+
+#### **创始人，iDoris AI**（至今）
+- 开源应用型 AI 组织：“组织大脑” · 数字公共品 · Apache 2.0
+- 总部位于清迈，服务泰国及东南亚的团队、社区与组织
+- 实用四阶段应用型 AI 交付模型：Discover（发现）→ Enable（赋能）→ Implement（实施）→ Operate（运营）
+- 技术生态：**iDoris**（组织大脑与模型网关/调优）、**Agent24**（7×24 个人/组织 AI 智能体框架）、**Hyphae**（去中心化智能体通信网格）
+- 网站：[idoris.ai](https://idoris.ai)
+- 咨询：[jason@idoris.ai](mailto:jason@idoris.ai)
+
+#### **EDUAI — iDoris AI 旗舰 AI 教育产品线**（至今）
+- 面向泰国及东南亚国际学校
+- 课程：标准四阶段“驾照”模型（T/L/P/B）
+  - **Touching / 接触**（10 小时，L1 AI 学员许可证）：动手实践的 AI 素养基础与安全课堂使用
+  - **Learning / 学习**（36 小时 / 16 周，L2 AI 驾照）：结构化问题解决与 AI 协作
+  - **Practicing / 实践**（60–90 小时，L3 道路日志）：真实项目执行，含内部/外部客户验收闭环
+  - **Building / 构建**（120–200 小时，L4 构建者作品集）：氛围编程（vibe coding）并构建真实的 AI 应用
+- 核心主题：*Augment（增强）* — 人类设定方向，AI 提供杠杆
+- 对齐 UNESCO、OECD/EC AI Literacy 2026、IB、Cambridge、ISTE、泰国 IPST CS085 与泰国 PDPA
+- 面向学校的交付：必修教师认证培训（3–7 天）；合规与未成年人安全方案（泰国 PDPA 家长同意模板、学校 DPA、学校 AI 与学术诚信政策，以及未成年人安全护栏：PII 保护、不安全内容拦截/教师提醒、零数据保留路由、审计日志）；年度本地辅导与复盘支持
+- 当前阶段：**试点前**。正在招募泰国（清迈 / 曼谷）首批试点国际学校，计划于 2027 年初启动。已预约在 Lanna International School 举办外联工作坊
+- 网站：[edu.idoris.ai](https://edu.idoris.ai)
 
 ---
 
@@ -196,13 +226,14 @@
 ### **工作经历**
 
 #### **技术领导角色**
+- **创始人，iDoris AI**（至今）：清迈开源应用型 AI 组织创始人；正在建设面向国际学校的旗舰 AI 教育产品线 EDUAI
 - **联合创始人兼 CTO, SoulWallet** (2022 - 2023)：共同创立并领导 ERC-4337 智能合约钱包的技术开发
   - 获得以太坊黑客松账户抽象领域一等奖（2022 年 10 月）
   - 获得包括 Vitalik Buterin 在内的以太坊 OG 投资，融资 200 万美元，估值 2000 万美元
   - 领导账户抽象钱包解决方案的技术架构和实施
   - 构建具有先进安全功能的前沿智能合约钱包
   - 2023 年从 CTO 职位转向攻读博士学位
-- **高级专家/技术负责人，SchoolPal** (2019 - 2021)：领导多事业部研发团队，管理 SAAS 系统架构
+- **高级专家/技术负责人，SchoolPal** (2019 - 2021)：领导多事业部研发团队，管理面向教育行业的 SAAS 系统架构
 - **总监，京东 JD.com** (2017 - 2019)：管理多产品线的研发团队
 - **高级经理，TQMall** (2014 - 2017)：建立并扩展研发团队从 10 人到 200+ 人
 
@@ -264,4 +295,4 @@
 
 ---
 
-*最后更新：2026 年 5 月*
+*最后更新：2026 年 12 月*
