@@ -1,0 +1,577 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>iDoris AI &amp; EDUAI | Huifeng (Jason) Jiao</title>
+    <meta name="description" content="Huifeng (Jason) Jiao is dedicated to leveraging technology—spanning AI, blockchain, and digital public goods—to enhance the well-being of digital life. Founder of iDoris AI and EDUAI.">
+    <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,600;1,400&family=Open+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        * { box-sizing: border-box; }
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: 'Open Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+            color: #2d3748;
+            background-color: #f4f6f9;
+            line-height: 1.6;
+        }
+        h1, h2, h3, h4 {
+            font-family: 'Lora', serif;
+            color: #1a202c;
+            margin-top: 0;
+        }
+        a { color: #2c5282; text-decoration: none; transition: color 0.15s ease; }
+        a:hover { color: #2b6cb0; text-decoration: underline; }
+        .container {
+            max-width: 1180px;
+            margin: 40px auto;
+            background: #ffffff;
+            padding: 40px 48px;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+            display: flex;
+            gap: 48px;
+            border-top: 5px solid #2c5282;
+            border-radius: 4px;
+        }
+        .sidebar { flex: 0 0 250px; text-align: center; }
+        .profile-img {
+            width: 190px;
+            height: 190px;
+            border-radius: 50%;
+            object-fit: cover;
+            margin-bottom: 16px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+        }
+        .sidebar h2 { font-size: 1.45rem; margin: 8px 0 4px 0; }
+        .sidebar p.title {
+            font-size: 0.9rem;
+            color: #4a5568;
+            margin-bottom: 20px;
+            line-height: 1.4;
+        }
+        .contact-info {
+            text-align: left;
+            font-size: 0.88rem;
+            border-top: 1px solid #edf2f7;
+            padding-top: 18px;
+        }
+        .contact-info ul { list-style: none; padding: 0; margin: 0; }
+        .contact-info li {
+            margin-bottom: 11px;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+        .contact-info li.active a {
+            font-weight: 700;
+            color: #1a365d;
+            background-color: #ebf8ff;
+            padding: 2px 8px;
+            border-radius: 4px;
+            text-decoration: none;
+        }
+        .main-content { flex: 1; min-width: 0; }
+        .hero-banner {
+            background: linear-gradient(135deg, #1a365d 0%, #2b6cb0 100%);
+            border-radius: 12px;
+            padding: 28px 32px;
+            color: #ffffff;
+            margin-bottom: 32px;
+            box-shadow: 0 8px 24px rgba(44, 82, 130, 0.18);
+            position: relative;
+            overflow: hidden;
+        }
+        .hero-banner::after {
+            content: "";
+            position: absolute;
+            top: -50%;
+            right: -10%;
+            width: 300px;
+            height: 300px;
+            background: radial-gradient(circle, rgba(255,255,255,0.12) 0%, rgba(255,255,255,0) 70%);
+            border-radius: 50%;
+            pointer-events: none;
+        }
+        .hero-tag {
+            display: inline-block;
+            font-size: 0.75rem;
+            text-transform: uppercase;
+            letter-spacing: 0.08em;
+            background: rgba(255, 255, 255, 0.18);
+            padding: 3px 10px;
+            border-radius: 20px;
+            margin-bottom: 12px;
+            font-weight: 600;
+        }
+        .hero-title {
+            margin: 0 0 10px 0;
+            font-size: 1.55rem;
+            line-height: 1.35;
+            font-family: 'Lora', serif;
+            color: #ffffff;
+        }
+        .hero-desc {
+            margin: 0;
+            font-size: 0.95rem;
+            color: #e2e8f0;
+            line-height: 1.55;
+        }
+        .hero-links {
+            margin-top: 16px;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        .hero-btn {
+            display: inline-block;
+            background: rgba(255,255,255,0.16);
+            color: #ffffff;
+            padding: 6px 12px;
+            border-radius: 6px;
+            font-size: 0.85rem;
+            font-weight: 600;
+            text-decoration: none;
+        }
+        .hero-btn:hover {
+            background: rgba(255,255,255,0.28);
+            color: #ffffff;
+            text-decoration: none;
+        }
+        .section-header {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            border-bottom: 2px solid #e2e8f0;
+            padding-bottom: 8px;
+            margin: 36px 0 20px 0;
+        }
+        .section-header h2 {
+            font-size: 1.28rem;
+            margin: 0;
+            color: #2d3748;
+        }
+        .section-count {
+            font-size: 0.8rem;
+            background: #edf2f7;
+            color: #4a5568;
+            padding: 2px 8px;
+            border-radius: 10px;
+            font-weight: 600;
+        }
+        .lead { font-size: 1.02rem; margin-top: 0; }
+        .cards-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+            gap: 16px;
+            margin-bottom: 12px;
+        }
+        .product-card, .stage-card, .info-card {
+            background: #ffffff;
+            border: 1px solid #e2e8f0;
+            border-radius: 10px;
+            padding: 18px 18px 16px;
+            box-shadow: 0 2px 6px rgba(0, 0, 0, 0.03);
+        }
+        .card-kicker {
+            font-size: 0.72rem;
+            text-transform: uppercase;
+            letter-spacing: 0.06em;
+            color: #2b6cb0;
+            font-weight: 700;
+            margin-bottom: 6px;
+        }
+        .product-card h3, .stage-card h3, .info-card h3 {
+            font-size: 1.05rem;
+            margin: 0 0 8px 0;
+        }
+        .product-card p, .stage-card p, .info-card p {
+            margin: 0;
+            font-size: 0.92rem;
+            color: #2d3748;
+        }
+        .stage-meta {
+            font-size: 0.82rem;
+            color: #4a5568;
+            margin-bottom: 8px;
+            font-style: italic;
+        }
+        .status-box {
+            background: #fffbeb;
+            border: 1px solid #fcd34d;
+            border-left: 4px solid #d69e2e;
+            border-radius: 8px;
+            padding: 16px 18px;
+            margin: 8px 0 20px;
+        }
+        .status-box strong { color: #744210; }
+        .status-box p { margin: 6px 0 0; }
+        .note-list, .plain-list { padding-left: 20px; margin: 10px 0 0; }
+        .note-list li, .plain-list li { margin-bottom: 8px; }
+        .pill-row { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 12px; }
+        .tag-pill {
+            font-size: 0.72rem;
+            background: #edf2f7;
+            color: #4a5568;
+            padding: 2px 8px;
+            border-radius: 4px;
+            font-weight: 500;
+        }
+        .contact-panel {
+            background: #f7fafc;
+            border: 1px solid #e2e8f0;
+            border-radius: 10px;
+            padding: 18px 20px;
+        }
+        .contact-panel p { margin: 0 0 8px; }
+        @media (max-width: 860px) {
+            .container {
+                flex-direction: column;
+                padding: 48px 18px 24px;
+                margin: 0;
+            }
+            .main-content {
+                order: -1;
+            }
+            .sidebar { flex: none; padding-bottom: 16px; }
+            .cards-grid { grid-template-columns: 1fr; }
+        }
+        .lang-switcher {
+            position: fixed;
+            top: 16px;
+            right: 20px;
+            z-index: 9999;
+            display: flex;
+            align-items: center;
+            background: #ffffff;
+            border: 1px solid #cbd5e0;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+            border-radius: 24px;
+            padding: 4px 8px;
+            gap: 4px;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+        }
+        .lang-btn {
+            background: transparent;
+            border: none;
+            padding: 4px 10px;
+            border-radius: 14px;
+            cursor: pointer;
+            font-size: 0.82rem;
+            font-weight: 500;
+            color: #4a5568;
+            transition: all 0.2s ease;
+            outline: none;
+        }
+        .lang-btn:hover { background: #edf2f7; color: #2b6cb0; }
+        .lang-btn.active { background: #2c5282; color: #ffffff; font-weight: 600; }
+        @media (max-width: 640px) {
+            .lang-switcher { top: 10px; right: 10px; padding: 2px 6px; }
+            .lang-btn { padding: 3px 6px; font-size: 0.75rem; }
+        }
+        .goog-te-banner-frame,
+        iframe.goog-te-banner-frame,
+        iframe.skiptranslate,
+        .skiptranslate iframe.goog-te-banner-frame { display: none !important; visibility: hidden !important; height: 0 !important; }
+        body { top: 0px !important; position: static !important; }
+        #goog-gt-tt, .goog-te-balloon-frame { display: none !important; }
+        .goog-text-highlight { background: transparent !important; box-shadow: none !important; }
+        .lang-switcher { z-index: 2147483646 !important; }
+    </style>
+</head>
+<body>
+
+<div class="lang-switcher notranslate" translate="no">
+    <span style="font-size: 0.85rem; margin-right: 2px;">🌐</span>
+    <button type="button" class="lang-btn active" onclick="setLanguage('en')">EN</button>
+    <button type="button" class="lang-btn" onclick="setLanguage('zh-CN')">中文</button>
+    <button type="button" class="lang-btn" onclick="setLanguage('th')">ไทย</button>
+</div>
+<div id="google_translate_element" style="display:none;"></div>
+
+<div class="container">
+    <aside class="sidebar">
+        <img src="jhfnetboy.jpeg" alt="Huifeng (Jason) Jiao" class="profile-img">
+        <h2 class="notranslate" translate="no">Huifeng Jiao</h2>
+        <p class="title">Founder, <span class="notranslate" translate="no">iDoris AI</span><br>PhD Candidate in Digital Innovation<br>Chiang Mai University</p>
+
+        <div class="contact-info">
+            <ul>
+                <li>🏠 <a href="index.html">Academic Profile</a></li>
+                <li class="active">🧠 <a href="idoris.html">iDoris AI &amp; EDUAI</a></li>
+                <li>🔬 <a href="jlab.html">About jLab</a></li>
+                <li>🏛️ <a href="academic-building.html">Academic Building</a></li>
+                <li>📧 <a href="mailto:jason@idoris.ai">jason@idoris.ai</a></li>
+                <li>📧 <a href="mailto:jhfnetboy@gmail.com">jhfnetboy@gmail.com</a></li>
+                <li>🐦 <a href="https://x.com/jhfnetboy" target="_blank" rel="noopener">@jhfnetboy</a></li>
+                <li>🐙 <a href="https://github.com/jhfnetboy" target="_blank" rel="noopener">github.com/jhfnetboy</a></li>
+                <li>🌐 <a href="https://idoris.ai" target="_blank" rel="noopener">idoris.ai</a></li>
+                <li>🎓 <a href="https://edu.idoris.ai" target="_blank" rel="noopener">edu.idoris.ai</a></li>
+            </ul>
+        </div>
+    </aside>
+
+    <main class="main-content">
+        <div class="hero-banner">
+            <span class="hero-tag">Current Applied AI &amp; EdTech Venture</span>
+            <h1 class="hero-title">iDoris AI and EDUAI</h1>
+            <p class="hero-desc">
+                Huifeng (Jason) Jiao is founder of <span class="notranslate" translate="no">iDoris AI</span>, an open-source Applied AI organization based in Chiang Mai.
+                <span class="notranslate" translate="no">EDUAI</span> is the flagship AI education product line of iDoris AI, built for international schools in Thailand and Southeast Asia.
+            </p>
+            <div class="hero-links">
+                <a class="hero-btn" href="https://idoris.ai" target="_blank" rel="noopener">idoris.ai ↗</a>
+                <a class="hero-btn" href="https://edu.idoris.ai" target="_blank" rel="noopener">edu.idoris.ai ↗</a>
+                <a class="hero-btn" href="mailto:jason@idoris.ai">jason@idoris.ai</a>
+            </div>
+        </div>
+
+        <p class="lead">
+            Jason is dedicated to leveraging technology—spanning AI, blockchain, and digital public goods—to enhance the well-being of digital life.
+            This current work sits alongside his PhD research at Chiang Mai University and draws on 18+ years in tech management, including M3 at JD.com and P9 at Schoolpal, an education SaaS company.
+        </p>
+
+        <div class="section-header">
+            <h2>iDoris AI</h2>
+            <span class="section-count">Applied AI</span>
+        </div>
+        <p>
+            <span class="notranslate" translate="no">iDoris AI</span> is an open-source Applied AI organization.
+            Its public identity is <strong>“The Organizational Brain”</strong> · Digital Public Goods · Apache 2.0.
+            Based in Chiang Mai, it serves teams, communities, and organizations across Thailand and Southeast Asia.
+        </p>
+        <p>
+            Delivery follows a practical four-stage model. Teams can enter at the stage that matches their current work:
+            <strong>Discover → Enable → Implement → Operate</strong>.
+        </p>
+        <div class="cards-grid">
+            <div class="stage-card">
+                <div class="card-kicker">Stage 1</div>
+                <h3>Discover</h3>
+                <p>Understand the real work, constraints, and whether applied AI is the right next step.</p>
+            </div>
+            <div class="stage-card">
+                <div class="card-kicker">Stage 2</div>
+                <h3>Enable</h3>
+                <p>Build practical capability with the people who will use AI in their day-to-day roles.</p>
+            </div>
+            <div class="stage-card">
+                <div class="card-kicker">Stage 3</div>
+                <h3>Implement</h3>
+                <p>Put selected workflows, tools, and integrations into actual organizational use.</p>
+            </div>
+            <div class="stage-card">
+                <div class="card-kicker">Stage 4</div>
+                <h3>Operate</h3>
+                <p>Keep the work running after launch through review, support, and continued improvement.</p>
+            </div>
+        </div>
+
+        <h3 style="margin-top: 24px;">Technical ecosystem</h3>
+        <div class="cards-grid">
+            <div class="product-card">
+                <div class="card-kicker">Organizational brain</div>
+                <h3 class="notranslate" translate="no">iDoris</h3>
+                <p>Organizational brain and model gateway / tuning layer for applied AI work.</p>
+            </div>
+            <div class="product-card">
+                <div class="card-kicker">Agent framework</div>
+                <h3 class="notranslate" translate="no">Agent24</h3>
+                <p>24/7 personal and organizational AI agent framework.</p>
+            </div>
+            <div class="product-card">
+                <div class="card-kicker">Agent mesh</div>
+                <h3 class="notranslate" translate="no">Hyphae</h3>
+                <p>Decentralized agent communication mesh.</p>
+            </div>
+        </div>
+        <p>
+            Related open-source systems are also listed on the
+            <a href="academic-building.html">Academic Building</a> page.
+        </p>
+
+        <div class="section-header" id="eduai">
+            <h2>EDUAI</h2>
+            <span class="section-count">Flagship EdTech line</span>
+        </div>
+        <p>
+            <span class="notranslate" translate="no">EDUAI</span> is the flagship AI education product line of iDoris AI,
+            built for international schools in Thailand and Southeast Asia.
+            The current offer is a curriculum, teacher certification, and compliance-first teaching framework in rollout.
+            The online teaching platform is not described here as already deployed in schools.
+        </p>
+        <p>
+            Core theme: <strong>Augment</strong> — humans set direction, AI provides leverage.
+        </p>
+
+        <h3>Curriculum: four-stage “Driving Licence” model (T/L/P/B)</h3>
+        <div class="cards-grid">
+            <div class="stage-card">
+                <div class="card-kicker">T · Touching</div>
+                <h3>L1 AI Learner Permit</h3>
+                <div class="stage-meta">10 hours</div>
+                <p>Hands-on AI literacy fundamentals and safe classroom use.</p>
+            </div>
+            <div class="stage-card">
+                <div class="card-kicker">L · Learning</div>
+                <h3>L2 AI Licence</h3>
+                <div class="stage-meta">36 hours / 16 weeks</div>
+                <p>Structured problem solving and AI collaboration.</p>
+            </div>
+            <div class="stage-card">
+                <div class="card-kicker">P · Practicing</div>
+                <h3>L3 Road Log</h3>
+                <div class="stage-meta">60–90 hours</div>
+                <p>Real-world project execution with internal and external client acceptance loops.</p>
+            </div>
+            <div class="stage-card">
+                <div class="card-kicker">B · Building</div>
+                <h3>L4 Builder Portfolio</h3>
+                <div class="stage-meta">120–200 hours</div>
+                <p>Vibe coding and building real AI-powered applications.</p>
+            </div>
+        </div>
+        <p>Aligned with international and local standards:</p>
+        <div class="pill-row">
+            <span class="tag-pill">UNESCO</span>
+            <span class="tag-pill">OECD/EC AI Literacy 2026</span>
+            <span class="tag-pill">IB</span>
+            <span class="tag-pill">Cambridge</span>
+            <span class="tag-pill">ISTE</span>
+            <span class="tag-pill">Thai IPST CS085</span>
+            <span class="tag-pill">Thai PDPA</span>
+        </div>
+
+        <h3 style="margin-top: 28px;">School-ready delivery</h3>
+        <div class="cards-grid">
+            <div class="info-card">
+                <h3>Teacher certification</h3>
+                <p>Mandatory teacher certification training of 3–7 days, so school teachers can teach independently.</p>
+            </div>
+            <div class="info-card">
+                <h3>Compliance and minor safety</h3>
+                <p>Thai PDPA parental consent templates, school DPA, school AI and academic integrity policy, and minor-safe guardrails: PII protection, unsafe content blocking and teacher alerts, zero-data-retention routing, and audit logs.</p>
+            </div>
+            <div class="info-card">
+                <h3>Local coaching</h3>
+                <p>Annual local coaching and review support for participating schools.</p>
+            </div>
+        </div>
+
+        <div class="section-header">
+            <h2>Current stage</h2>
+            <span class="section-count">Pre-pilot</span>
+        </div>
+        <div class="status-box">
+            <strong>EDUAI is pre-pilot.</strong>
+            <p>
+                The team is recruiting initial pilot international schools in Thailand, in Chiang Mai and Bangkok, for early 2027.
+                An outreach workshop is booked at Lanna International School.
+                EDUAI currently offers a curriculum, teacher certification, and a compliance-first teaching framework in rollout.
+            </p>
+        </div>
+
+        <div class="section-header" id="print-kit">
+            <h2>Event &amp; Print Kit</h2>
+            <span class="section-count">Expo materials</span>
+        </div>
+        <p>School expo, workshop, and print materials for EDUAI:</p>
+        <div class="cards-grid">
+            <div class="info-card">
+                <h3><a href="eduai-expo.html">Expo / workshop landing page</a></h3>
+                <p>Mobile-first 30-second overview for principals, teachers, and parents scanning a QR code.</p>
+            </div>
+            <div class="info-card">
+                <h3><a href="eduai-onepager.html">A4 EDUAI one-pager</a></h3>
+                <p>Print-ready single-page brief for international school principals, academic heads, and IT directors.</p>
+            </div>
+            <div class="info-card">
+                <h3><a href="business-card.html">Business card</a></h3>
+                <p>Print-ready double-sided card with founder details and the expo QR code.</p>
+            </div>
+        </div>
+
+        <div class="section-header" id="contact">
+            <h2>Contact</h2>
+        </div>
+        <div class="contact-panel">
+            <p>For iDoris AI and EDUAI inquiries: <a href="mailto:jason@idoris.ai">jason@idoris.ai</a></p>
+            <p>Personal email: <a href="mailto:jhfnetboy@gmail.com">jhfnetboy@gmail.com</a></p>
+            <p>X: <a href="https://x.com/jhfnetboy" target="_blank" rel="noopener">@jhfnetboy</a></p>
+            <p>GitHub: <a href="https://github.com/jhfnetboy" target="_blank" rel="noopener">github.com/jhfnetboy</a></p>
+            <p>Websites: <a href="https://idoris.ai" target="_blank" rel="noopener">idoris.ai</a> · <a href="https://edu.idoris.ai" target="_blank" rel="noopener">edu.idoris.ai</a></p>
+        </div>
+    </main>
+</div>
+
+<script type="text/javascript">
+function googleTranslateElementInit() {
+    new google.translate.TranslateElement({
+        pageLanguage: 'en',
+        includedLanguages: 'en,zh-CN,th',
+        autoDisplay: false
+    }, 'google_translate_element');
+}
+
+function setLanguage(lang) {
+    var host = window.location.hostname;
+    var cookieVal = '/en/' + lang;
+    if (lang === 'en') {
+        document.cookie = 'googtrans=; expires=Thu, 01 Jan 1970 00:00:00 UTC; path=/;';
+        document.cookie = 'googtrans=; expires=Thu, 01 Jan 1970 00:00:00 UTC; domain=' + host + '; path=/;';
+        document.cookie = 'googtrans=; expires=Thu, 01 Jan 1970 00:00:00 UTC; domain=.' + host + '; path=/;';
+        window.location.reload();
+        return;
+    }
+    document.cookie = 'googtrans=' + cookieVal + '; path=/;';
+    document.cookie = 'googtrans=' + cookieVal + '; domain=' + host + '; path=/;';
+    document.cookie = 'googtrans=' + cookieVal + '; domain=.' + host + '; path=/;';
+
+    var teCombo = document.querySelector('.goog-te-combo');
+    if (teCombo) {
+        teCombo.value = lang;
+        teCombo.dispatchEvent(new Event('change'));
+    } else {
+        window.location.reload();
+    }
+    updateActiveLangBtn(lang);
+}
+
+function updateActiveLangBtn(lang) {
+    var btns = document.querySelectorAll('.lang-btn');
+    btns.forEach(function(btn) {
+        btn.classList.remove('active');
+        if ((lang === 'en' && btn.innerText.trim() === 'EN') ||
+            (lang === 'zh-CN' && btn.innerText.trim() === '中文') ||
+            (lang === 'th' && btn.innerText.trim() === 'ไทย')) {
+            btn.classList.add('active');
+        }
+    });
+}
+
+function hideTranslateBanner() {
+    var nodes = document.querySelectorAll('iframe.goog-te-banner-frame, iframe.skiptranslate, .goog-te-banner-frame');
+    nodes.forEach(function(el) {
+        el.style.setProperty('display', 'none', 'important');
+        el.style.setProperty('visibility', 'hidden', 'important');
+        el.style.setProperty('height', '0', 'important');
+    });
+    document.body.style.setProperty('top', '0px', 'important');
+}
+
+document.addEventListener('DOMContentLoaded', function() {
+    var m = document.cookie.match(/googtrans=\/[^/]+\/([^;]+)/);
+    var currentLang = m ? m[1] : 'en';
+    updateActiveLangBtn(currentLang);
+    hideTranslateBanner();
+    var observer = new MutationObserver(hideTranslateBanner);
+    observer.observe(document.documentElement, { childList: true, subtree: true });
+    setTimeout(hideTranslateBanner, 500);
+    setTimeout(hideTranslateBanner, 1500);
+});
+</script>
+<script src="name-fix.js"></script>
+<script type="text/javascript" src="//translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
+
+</body>
+</html>

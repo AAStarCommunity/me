@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EDUAI · AI Literacy for International Schools</title>
+    <meta name="description" content="EDUAI by iDoris AI: a 30-second overview of AI literacy for international schools in Thailand, with a free school demo and teacher workshop booking.">
+    <style>
+        * { box-sizing: border-box; }
+        body {
+            margin: 0;
+            font-family: "Open Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+            background: #f4f6f9;
+            color: #1a202c;
+            line-height: 1.5;
+        }
+        .wrap { max-width: 560px; margin: 0 auto; padding: 64px 16px 32px; }
+        .hero {
+            background: linear-gradient(135deg, #1a365d 0%, #2b6cb0 100%);
+            color: #fff;
+            border-radius: 16px;
+            padding: 22px 18px;
+            margin-bottom: 14px;
+        }
+        .hero .kicker { font-size: 12px; letter-spacing: 0.08em; text-transform: uppercase; opacity: 0.85; margin: 0 0 6px; }
+        h1 { font-family: Georgia, "Times New Roman", serif; font-size: 1.55rem; line-height: 1.25; margin: 0 0 8px; }
+        .hero p { margin: 0; color: #e2e8f0; font-size: 0.95rem; }
+        .card {
+            background: #fff;
+            border-radius: 14px;
+            padding: 16px;
+            margin-bottom: 12px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.04);
+        }
+        h2 { font-size: 1.05rem; margin: 0 0 10px; }
+        .stage { border-left: 3px solid #2b6cb0; padding: 0 0 0 10px; margin-bottom: 10px; }
+        .stage strong { display: block; }
+        .stage span { color: #4a5568; font-size: 0.88rem; }
+        ul { margin: 0; padding-left: 18px; }
+        li { margin-bottom: 6px; }
+        .cta {
+            display: block;
+            text-align: center;
+            text-decoration: none;
+            border-radius: 10px;
+            padding: 13px 14px;
+            font-weight: 700;
+            margin-bottom: 8px;
+        }
+        .cta-primary { background: #2c5282; color: #fff; }
+        .cta-secondary { background: #ebf8ff; color: #1a365d; }
+        .copy-row { display: flex; gap: 8px; margin-top: 4px; }
+        .copy-row button, .copy-row a {
+            flex: 1;
+            border: 1px solid #cbd5e0;
+            background: #fff;
+            color: #2c5282;
+            border-radius: 8px;
+            padding: 10px;
+            font-size: 0.9rem;
+            text-align: center;
+            text-decoration: none;
+            cursor: pointer;
+        }
+        .links a { display: block; margin-bottom: 8px; color: #2c5282; }
+        .note { font-size: 0.82rem; color: #4a5568; }
+        .lang-switcher {
+            position: fixed;
+            top: 12px;
+            right: 12px;
+            z-index: 2147483646;
+            display: flex;
+            align-items: center;
+            background: #ffffff;
+            border: 1px solid #cbd5e0;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+            border-radius: 24px;
+            padding: 4px 8px;
+            gap: 4px;
+        }
+        .lang-btn {
+            background: transparent;
+            border: none;
+            padding: 4px 10px;
+            border-radius: 14px;
+            cursor: pointer;
+            font-size: 0.82rem;
+            color: #4a5568;
+        }
+        .lang-btn.active { background: #2c5282; color: #fff; font-weight: 600; }
+        .goog-te-banner-frame,
+        iframe.goog-te-banner-frame,
+        iframe.skiptranslate { display: none !important; visibility: hidden !important; height: 0 !important; }
+        body { top: 0px !important; position: static !important; }
+        #goog-gt-tt, .goog-te-balloon-frame { display: none !important; }
+    </style>
+</head>
+<body>
+<div class="lang-switcher notranslate" translate="no">
+    <span style="font-size: 0.85rem; margin-right: 2px;">🌐</span>
+    <button type="button" class="lang-btn active" onclick="setLanguage('en')">EN</button>
+    <button type="button" class="lang-btn" onclick="setLanguage('zh-CN')">中文</button>
+    <button type="button" class="lang-btn" onclick="setLanguage('th')">ไทย</button>
+</div>
+<div id="google_translate_element" style="display:none;"></div>
+
+<main class="wrap">
+    <section class="hero">
+        <p class="kicker">EDUAI by iDoris AI</p>
+        <h1>AI Literacy for International Schools in Thailand</h1>
+        <p>Chiang Mai-based. A 30-second overview for principals, teachers, and parents.</p>
+    </section>
+
+    <section class="card">
+        <h2>4-stage Driving Licence model</h2>
+        <div class="stage"><strong>Touching · 10h · L1 AI Learner Permit</strong><span>Hands-on AI literacy and safe classroom use.</span></div>
+        <div class="stage"><strong>Learning · 36h / 16 weeks · L2 AI Licence</strong><span>Structured problem solving and AI collaboration.</span></div>
+        <div class="stage"><strong>Practicing · 60–90h · L3 Road Log</strong><span>Real-world projects with client acceptance loops.</span></div>
+        <div class="stage"><strong>Building · 120–200h · L4 Builder Portfolio</strong><span>Vibe coding and real AI-powered applications.</span></div>
+        <p class="note">Augment: humans set direction, AI provides leverage. EDUAI is currently pre-pilot.</p>
+    </section>
+
+    <section class="card">
+        <h2>Thai PDPA minor-safety package</h2>
+        <p><strong>3 documents</strong></p>
+        <ul>
+            <li>Thai PDPA parental consent template</li>
+            <li>School DPA</li>
+            <li>School AI and academic integrity policy</li>
+        </ul>
+        <p><strong>4 guardrails</strong></p>
+        <ul>
+            <li>PII protection</li>
+            <li>Unsafe-content blocking and teacher alerts</li>
+            <li>Zero-data-retention routing</li>
+            <li>Audit logs</li>
+        </ul>
+    </section>
+
+    <section class="card">
+        <h2>Next step</h2>
+        <a class="cta cta-primary" href="mailto:jason@idoris.ai?subject=EDUAI%20school%20demo%20%2F%20teacher%20workshop&amp;body=Hello%20Jason%2C%0A%0AI%20would%20like%20to%20book%20a%20free%2060-minute%20EDUAI%20school%20demo%20or%20teacher%20workshop.%0A%0ASchool%3A%0ARole%3A%0ACity%3A%0APreferred%20time%3A%0A">Book a Free 60-Min School Demo / Teacher Workshop</a>
+        <div class="copy-row">
+            <button type="button" onclick="copyEmail()">Copy Email</button>
+            <a href="mailto:jason@idoris.ai">jason@idoris.ai</a>
+        </div>
+        <p class="note" id="copy-status" hidden>Email copied.</p>
+        <a class="cta cta-secondary" href="eduai-onepager.html" style="margin-top:12px;">View / Print A4 One-Pager</a>
+    </section>
+
+    <section class="card links">
+        <h2>Explore more</h2>
+        <a href="https://edu.idoris.ai" target="_blank" rel="noopener">Full curriculum · edu.idoris.ai</a>
+        <a href="idoris.html">iDoris AI &amp; EDUAI founder profile</a>
+        <a href="index.html">Academic profile</a>
+        <a href="https://x.com/jhfnetboy" target="_blank" rel="noopener">X · @jhfnetboy</a>
+    </section>
+</main>
+
+<script>
+function copyEmail() {
+    var email = 'jason@idoris.ai';
+    var status = document.getElementById('copy-status');
+    function done() { status.hidden = false; }
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(email).then(done).catch(function() {
+            window.prompt('Copy this email:', email);
+        });
+    } else {
+        window.prompt('Copy this email:', email);
+    }
+}
+
+function googleTranslateElementInit() {
+    new google.translate.TranslateElement({
+        pageLanguage: 'en',
+        includedLanguages: 'en,zh-CN,th',
+        autoDisplay: false
+    }, 'google_translate_element');
+}
+
+function setLanguage(lang) {
+    var host = window.location.hostname;
+    var cookieVal = '/en/' + lang;
+    if (lang === 'en') {
+        document.cookie = 'googtrans=; expires=Thu, 01 Jan 1970 00:00:00 UTC; path=/;';
+        document.cookie = 'googtrans=; expires=Thu, 01 Jan 1970 00:00:00 UTC; domain=' + host + '; path=/;';
+        document.cookie = 'googtrans=; expires=Thu, 01 Jan 1970 00:00:00 UTC; domain=.' + host + '; path=/;';
+        window.location.reload();
+        return;
+    }
+    document.cookie = 'googtrans=' + cookieVal + '; path=/;';
+    document.cookie = 'googtrans=' + cookieVal + '; domain=' + host + '; path=/;';
+    document.cookie = 'googtrans=' + cookieVal + '; domain=.' + host + '; path=/;';
+    var teCombo = document.querySelector('.goog-te-combo');
+    if (teCombo) {
+        teCombo.value = lang;
+        teCombo.dispatchEvent(new Event('change'));
+    } else {
+        window.location.reload();
+    }
+    updateActiveLangBtn(lang);
+}
+
+function updateActiveLangBtn(lang) {
+    var btns = document.querySelectorAll('.lang-btn');
+    btns.forEach(function(btn) {
+        btn.classList.remove('active');
+        if ((lang === 'en' && btn.innerText.trim() === 'EN') ||
+            (lang === 'zh-CN' && btn.innerText.trim() === '中文') ||
+            (lang === 'th' && btn.innerText.trim() === 'ไทย')) {
+            btn.classList.add('active');
+        }
+    });
+}
+
+function hideTranslateBanner() {
+    var nodes = document.querySelectorAll('iframe.goog-te-banner-frame, iframe.skiptranslate, .goog-te-banner-frame');
+    nodes.forEach(function(el) {
+        el.style.setProperty('display', 'none', 'important');
+        el.style.setProperty('visibility', 'hidden', 'important');
+        el.style.setProperty('height', '0', 'important');
+    });
+    document.body.style.setProperty('top', '0px', 'important');
+}
+
+document.addEventListener('DOMContentLoaded', function() {
+    var m = document.cookie.match(/googtrans=\/[^/]+\/([^;]+)/);
+    var currentLang = m ? m[1] : 'en';
+    updateActiveLangBtn(currentLang);
+    hideTranslateBanner();
+    var observer = new MutationObserver(hideTranslateBanner);
+    observer.observe(document.documentElement, { childList: true, subtree: true });
+});
+</script>
+<script src="name-fix.js"></script>
+<script type="text/javascript" src="//translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
+</body>
+</html>

@@ -7,14 +7,21 @@
 </div>
 
 ## **Huifeng (Jason) Jiao**
+**Founder, iDoris AI**  
 **PhD Candidate in Digital Innovation**  
 **Chiang Mai University, Thailand**
+
+Dedicated to leveraging technology—spanning AI, blockchain, and digital public goods—to enhance the well-being of digital life.
 
 ---
 
 ### **Contact Information**
 - **Email:** jhfnetboy@gmail.com
+- **iDoris AI / EDUAI:** [jason@idoris.ai](mailto:jason@idoris.ai)
+- **iDoris AI:** [idoris.ai](https://idoris.ai)
+- **EDUAI:** [edu.idoris.ai](https://edu.idoris.ai)
 - **GitHub:** [github.com/jhfnetboy](https://github.com/jhfnetboy)
+- **X:** [@jhfnetboy](https://x.com/jhfnetboy)
 - **LinkedIn:** [linkedin.com/in-huifeng-jiao](https://www.linkedin.com/in/huifeng-jiao) not maintained
 - **Research Portfolio:** [hackmd.io/@jhfnetboy/BycDc_L6i](https://hackmd.io/@jhfnetboy/BycDc_L6i) not maintained
 - **Personal Blog:** [blog.jlab.tech](https://blog.jlab.tech)
@@ -80,6 +87,31 @@
 - Regular contributor to blockchain research through [personal blog](https://blog.jlab.tech)
 - Open-source research documentation on [AAStar Notion](https://cmuba.notion.site/Research-list-f4e428658b5e4d309cf37be58ff02b7d)
 - Community research contributions on DApp Learning, SeeDAO, and AAStar platforms
+
+---
+
+### **Current Ventures**
+
+#### **Founder, iDoris AI** (Present)
+- Open-source Applied AI organization: “The Organizational Brain” · Digital Public Goods · Apache 2.0
+- Based in Chiang Mai; serving teams, communities, and organizations across Thailand and Southeast Asia
+- Practical four-stage applied AI delivery model: Discover → Enable → Implement → Operate
+- Technical ecosystem: **iDoris** (organizational brain and model gateway/tuning), **Agent24** (24/7 personal/org AI agent framework), and **Hyphae** (decentralized agent communication mesh)
+- Website: [idoris.ai](https://idoris.ai)
+- Inquiries: [jason@idoris.ai](mailto:jason@idoris.ai)
+
+#### **EDUAI — Flagship AI education product line of iDoris AI** (Present)
+- Built for international schools in Thailand and Southeast Asia
+- Curriculum: canonical four-stage “Driving Licence” model (T/L/P/B)
+  - **Touching** (10h, L1 AI Learner Permit): hands-on AI literacy fundamentals and safe classroom use
+  - **Learning** (36h / 16 weeks, L2 AI Licence): structured problem solving and AI collaboration
+  - **Practicing** (60–90h, L3 Road Log): real-world project execution with internal/external client acceptance loops
+  - **Building** (120–200h, L4 Builder Portfolio): vibe coding and building real AI-powered applications
+- Core theme: *Augment* — humans set direction, AI provides leverage
+- Aligned with UNESCO, OECD/EC AI Literacy 2026, IB, Cambridge, ISTE, Thai IPST CS085, and Thai PDPA
+- School-ready delivery: mandatory teacher certification training (3–7 days); compliance and minor-safety package (Thai PDPA parental consent templates, school DPA, school AI and academic integrity policy, and minor-safe guardrails including PII protection, unsafe content blocking/teacher alerts, zero-data-retention routing, and audit logs); annual local coaching and review support
+- Current stage: **pre-pilot**. Recruiting initial pilot international schools in Thailand (Chiang Mai / Bangkok) for early 2027. Outreach workshop booked at Lanna International School
+- Website: [edu.idoris.ai](https://edu.idoris.ai)
 
 ---
 
@@ -195,13 +227,14 @@
 ### **Professional Experience**
 
 #### **Technical Leadership Roles**
+- **Founder, iDoris AI** (Present): Founder of an open-source Applied AI organization in Chiang Mai; building EDUAI, the flagship AI education product line for international schools
 - **Co-founder & CTO, SoulWallet** (2022 - 2023): Co-founded and led technical development of ERC-4337 smart contract wallet
   - Won first prize in Account Abstraction category at Ethereum Hackathon (October 2022)
   - Secured $2M funding with $20M valuation from Ethereum OGs including Vitalik Buterin
   - Led technical architecture and implementation of account abstraction wallet solution
   - Built cutting-edge smart contract wallet with advanced security features
   - Transitioned from CTO role to pursue PhD research in 2023
-- **Senior Expert/Tech Lead, SchoolPal** (2019 - 2021): Led multi-BU R&D teams, managed SAAS system architecture
+- **Senior Expert/Tech Lead, SchoolPal** (2019 - 2021): Led multi-BU R&D teams, managed SAAS system architecture for the education industry
 - **Director, JD.COM** (2017 - 2019): Managed R&D teams across multiple product lines
 - **Senior Manager, TQMall** (2014 - 2017): Built and scaled R&D team from 10 to 200+ members
 
@@ -264,4 +297,4 @@
 
 ---
 
-*Last Updated: May 2026* 
+*Last Updated: December 2026* 

@@ -6,7 +6,8 @@
 
 Many friends want to reach out to me and get to know me in seconds, so here is the TL;DR:
 
-- **Jason Jiao**, an idealistic life hacker and community contributor, working on Digital Public Goods and Society Enhancement powered by Blockchain and AI.
+- **Jason Jiao**, dedicated to leveraging technology—spanning AI, blockchain, and digital public goods—to enhance the well-being of digital life.
+- **Current venture:** Founder of [iDoris AI](https://idoris.ai); building [EDUAI](https://edu.idoris.ai), the flagship AI education product line for international schools in Thailand and Southeast Asia. Profile: [idoris.html](idoris.html). Inquiries: jason@idoris.ai
 - **Keywords:**
   - **20+ Years in Tech Management:** Product, Team, and Architecture
   - **ZJU MBA** with years of reflection on management
@@ -25,3 +26,4 @@ Many friends want to reach out to me and get to know me in seconds, so here is t
 - [X.com/jhfnetboy](https://X.com/jhfnetboy)
 - <img src="https://raw.githubusercontent.com/jhfnetboy/MarkDownImg/main/img/202603150832344.png"/>
 - [Github: jhfnetboy](https://github.com/jhfnetboy)
+- iDoris AI / EDUAI: jason@idoris.ai · [idoris.ai](https://idoris.ai) · [edu.idoris.ai](https://edu.idoris.ai)

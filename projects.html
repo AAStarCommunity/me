@@ -29,8 +29,9 @@
             color: white;
             text-decoration: none;
             padding: 10px 20px;
-            margin: 0 10px;
+            margin: 6px 8px;
             border-radius: 5px;
+            display: inline-block;
             transition: background-color 0.3s ease;
         }
         nav a:hover {
@@ -132,10 +133,14 @@
             }
         }
         /* Google Translate clean overrides */
-        .goog-te-banner-frame { display: none !important; }
+        .goog-te-banner-frame,
+        iframe.goog-te-banner-frame,
+        iframe.skiptranslate,
+        .skiptranslate iframe.goog-te-banner-frame { display: none !important; visibility: hidden !important; height: 0 !important; }
         body { top: 0px !important; position: static !important; }
         #goog-gt-tt, .goog-te-balloon-frame { display: none !important; }
         .goog-text-highlight { background: transparent !important; box-shadow: none !important; }
+        .lang-switcher { z-index: 2147483646 !important; }
 
     </style>
 </head>
@@ -151,17 +156,24 @@
 
     <header>
         <h1><strong style="font-size: 2em;">Huifeng (Jason) Jiao</strong></h1>
-        <p>PhD Candidate in Digital Innovation | Open Source Contributor | Ethereum Builder</p>
+        <p>Founder of iDoris AI | PhD Candidate in Digital Innovation | Technology for the well-being of digital life</p>
     </header>
     
     <nav>
         <a href="index.html">Home</a>
+        <a href="idoris.html">iDoris AI &amp; EDUAI</a>
         <a href="research.html">Research</a>
         <a href="projects.html" class="active">Projects & Experience</a>
     </nav>
 
     <div class="container">
         <h2>Experience</h2>
+        <div class="experience-item">
+            <h3><strong class="important">Founder</strong></h3>
+            <p><strong class="important">iDoris AI / EDUAI</strong> ·  </p>
+            <p>Present · Chiang Mai, Thailand</p>
+            <p>Founder of <a href="https://idoris.ai" target="_blank">iDoris AI</a>, an open-source Applied AI organization. Building <a href="https://edu.idoris.ai" target="_blank">EDUAI</a>, the flagship AI education product line for international schools in Thailand and Southeast Asia. EDUAI is currently pre-pilot. Details: <a href="idoris.html">iDoris AI &amp; EDUAI</a>.</p>
+        </div>
         <div class="experience-item">
             <h3><strong class="important">Core Contributor/Designer/Developer</strong></h3>
             <p><strong class="important">AAStar/Mushroom Protocol</strong> ·  </p>
@@ -197,6 +209,14 @@
 
     <div class="container">
         <h2>Projects & Initiatives</h2>
+        <div class="project-item">
+            <h3><strong class="important">iDoris AI</strong></h3>
+            <p>Open-source Applied AI organization (“The Organizational Brain” · Digital Public Goods · Apache 2.0), based in Chiang Mai and serving teams, communities, and organizations across Thailand and Southeast Asia. Delivery model: Discover → Enable → Implement → Operate. Technical ecosystem: iDoris, Agent24, and Hyphae. <a href="https://idoris.ai" target="_blank">idoris.ai</a> · <a href="idoris.html">profile page</a>.</p>
+        </div>
+        <div class="project-item">
+            <h3><strong class="important">EDUAI</strong></h3>
+            <p>Flagship AI education product line of iDoris AI for international schools in Thailand and Southeast Asia. Four-stage Driving Licence curriculum (Touching, Learning, Practicing, Building), mandatory teacher certification, and a compliance and minor-safety package. Current stage: pre-pilot, recruiting initial pilot international schools for early 2027. <a href="https://edu.idoris.ai" target="_blank">edu.idoris.ai</a> · <a href="idoris.html#eduai">profile page</a>.</p>
+        </div>
         <div class="project-item">
             <h3><strong class="important">AAStar</strong></h3>
             <p>Established in 2023, focusing on research and practice of Ethereum Account Abstraction, building an open-source blockchain account system [10, 12]. Actively participates and contributes to the Ethereum community [10].</p>
@@ -342,12 +362,28 @@ function updateActiveLangBtn(lang) {
     });
 }
 
+function hideTranslateBanner() {
+    var nodes = document.querySelectorAll('iframe.goog-te-banner-frame, iframe.skiptranslate, .goog-te-banner-frame');
+    nodes.forEach(function(el) {
+        el.style.setProperty('display', 'none', 'important');
+        el.style.setProperty('visibility', 'hidden', 'important');
+        el.style.setProperty('height', '0', 'important');
+    });
+    document.body.style.setProperty('top', '0px', 'important');
+}
+
 document.addEventListener('DOMContentLoaded', function() {
     var m = document.cookie.match(/googtrans=\/[^/]+\/([^;]+)/);
     var currentLang = m ? m[1] : 'en';
     updateActiveLangBtn(currentLang);
+    hideTranslateBanner();
+    var observer = new MutationObserver(hideTranslateBanner);
+    observer.observe(document.documentElement, { childList: true, subtree: true });
+    setTimeout(hideTranslateBanner, 500);
+    setTimeout(hideTranslateBanner, 1500);
 });
 </script>
+<script src="name-fix.js"></script>
 <script type="text/javascript" src="//translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
 
 </body>
