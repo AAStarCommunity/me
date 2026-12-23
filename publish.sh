@@ -1,4 +1,8 @@
 #!/bin/zsh
+# Fail fast so a missing papers/ directory or asset copy cannot deploy a
+# broken bundle. NULL_GLOB still lets unmatched globs such as *.png expand
+# to nothing instead of aborting the copy.
+set -e
 # Unmatched globs must not abort the copy. There is no root-level *.png,
 # and zsh nomatch used to fail the whole cp, so the jpegs never shipped.
 setopt NULL_GLOB
