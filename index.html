@@ -342,6 +342,10 @@
         .goog-text-highlight { background: transparent !important; box-shadow: none !important; }
         .lang-switcher { z-index: 2147483646 !important; }
 
+        /* Current Focus has hand-written Chinese; Google Translate sets <html lang> when it switches. */
+        .current-focus .lang-zh { display: none; }
+        html[lang^="zh"] .current-focus .lang-en { display: none; }
+        html[lang^="zh"] .current-focus .lang-zh { display: block; }
     </style>
 </head>
 <body>
@@ -375,7 +379,6 @@
                 <li>🔬 <a href="jlab.html">About jLab</a></li>
                 <li>🏛️ <a href="academic-building.html">Academic Building</a></li>
                 <li>📧 <a href="mailto:jason@idoris.ai">jason@idoris.ai</a></li>
-                <li>📧 <a href="mailto:jhfnetboy@gmail.com">jhfnetboy@gmail.com</a></li>
                 <li>🐦 <a href="https://x.com/jhfnetboy" target="_blank">@jhfnetboy</a></li>
                 <li>🐙 <a href="https://github.com/jhfnetboy" target="_blank">github.com/jhfnetboy</a></li>
                 <li>🌐 <a href="https://idoris.ai" target="_blank">idoris.ai</a></li>
@@ -391,9 +394,16 @@
     <main class="main-content">
         
         <section id="current-focus" class="current-focus">
-            <h2>Current Focus: iDoris AI &amp; EDUAI</h2>
-            <p>I am founder of <strong>iDoris AI</strong>, an open-source Applied AI organization based in Chiang Mai. iDoris AI is “The Organizational Brain” · Digital Public Goods · Apache 2.0, serving teams, communities, and organizations across Thailand and Southeast Asia.</p>
-            <p><strong>EDUAI</strong> is the flagship AI education product line of iDoris AI, built for international schools in Thailand and Southeast Asia. EDUAI is currently pre-pilot: recruiting initial pilot international schools in Thailand for early 2027.</p>
+            <div class="lang-en">
+                <h2>Current focus: EDUAI, the main product of iDoris AI</h2>
+                <p>I am the founder of <strong>iDoris AI</strong>. Our long-term goal is to help small and mid-sized organizations build a brain of their own. We start with people, so our current main product is <strong>EDUAI</strong>: a four-stage AI learning curriculum for international schools in Thailand and Southeast Asia.</p>
+                <p>EDUAI is pre-pilot; we have a workshop booked at Lanna International School, and we are in talks with our first founding schools.</p>
+            </div>
+            <div class="lang-zh notranslate" translate="no" lang="zh-CN">
+                <h2>当前聚焦：EDUAI，iDoris AI 的主要产品</h2>
+                <p>我是 <strong>iDoris AI</strong> 的创始人。我们的长期目标，是帮助中小组织建立自己的企业大脑。我们从人开始，所以当前的主要产品是 <strong>EDUAI</strong>：面向泰国及东南亚国际学校的四阶段 AI 学习课程。</p>
+                <p>EDUAI 目前处于试点前阶段，已预约 Lanna International School 的一场工作坊，首批天使学校正在沟通确定中。</p>
+            </div>
             <div class="focus-links">
                 <a href="idoris.html">Venture details</a>
                 <a href="https://idoris.ai" target="_blank">idoris.ai ↗</a>
@@ -509,7 +519,7 @@
                 </div>
                 <div class="entry-meta"><a href="idoris.html">iDoris AI</a> · <a href="https://idoris.ai" target="_blank">idoris.ai</a></div>
                 <div class="entry-desc">
-                    Founder of an open-source Applied AI organization based in Chiang Mai. iDoris AI delivers practical applied AI through Discover → Enable → Implement → Operate, and is building EDUAI, its flagship AI education product line for international schools in Thailand and Southeast Asia. EDUAI is currently pre-pilot.
+                    Founder of an open-source Applied AI organization based in Chiang Mai. iDoris AI delivers practical applied AI through Discover → Enable → Implement → Operate, and is building EDUAI, its main product, for international schools in Thailand and Southeast Asia. EDUAI is currently pre-pilot.
                 </div>
             </div>
             <div class="entry">
@@ -547,7 +557,7 @@
             <h2>Contact Me</h2>
             <div style="margin-top: 15px;">
                 <p>iDoris AI / EDUAI: <a href="mailto:jason@idoris.ai">jason@idoris.ai</a></p>
-                <p>Personal: <a href="mailto:jhfnetboy@gmail.com">jhfnetboy@gmail.com</a> · X: <a href="https://x.com/jhfnetboy" target="_blank">@jhfnetboy</a> · GitHub: <a href="https://github.com/jhfnetboy" target="_blank">github.com/jhfnetboy</a></p>
+                <p>X: <a href="https://x.com/jhfnetboy" target="_blank">@jhfnetboy</a> · GitHub: <a href="https://github.com/jhfnetboy" target="_blank">github.com/jhfnetboy</a></p>
                 <p>Scanning the QR code to reach me on X (Twitter):</p>
                 <img src="https://raw.githubusercontent.com/jhfnetboy/MarkDownImg/main/img/202603150832344.png" alt="Twitter QR Code" class="clickable-img" style="width: 45%; max-width: 300px; display: block; border-radius: 8px; box-shadow: 0 2px 8px rgba(0,0,0,0.1); margin-top: 15px;" onclick="openLightbox(this.src)" />
             </div>
