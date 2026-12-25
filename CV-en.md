@@ -100,7 +100,7 @@ Dedicated to leveraging technology—spanning AI, blockchain, and digital public
 - Website: [idoris.ai](https://idoris.ai)
 - Inquiries: [jason@idoris.ai](mailto:jason@idoris.ai)
 
-#### **EDUAI — Flagship AI education product line of iDoris AI** (Present)
+#### **EDUAI — Main product of iDoris AI** (Present)
 - Built for international schools in Thailand and Southeast Asia
 - Curriculum: canonical four-stage “Driving Licence” model (T/L/P/B)
   - **Touching** (10h, L1 AI Learner Permit): hands-on AI literacy fundamentals and safe classroom use
@@ -110,7 +110,7 @@ Dedicated to leveraging technology—spanning AI, blockchain, and digital public
 - Core theme: *Augment* — humans set direction, AI provides leverage
 - Aligned with UNESCO, OECD/EC AI Literacy 2026, IB, Cambridge, ISTE, Thai IPST CS085, and Thai PDPA
 - School-ready delivery: mandatory teacher certification training (3–7 days); compliance and minor-safety package (Thai PDPA parental consent templates, school DPA, school AI and academic integrity policy, and minor-safe guardrails including PII protection, unsafe content blocking/teacher alerts, zero-data-retention routing, and audit logs); annual local coaching and review support
-- Current stage: **pre-pilot**. Recruiting initial pilot international schools in Thailand (Chiang Mai / Bangkok) for early 2027. Outreach workshop booked at Lanna International School
+- Current stage: **pre-pilot**. We have a workshop booked at Lanna International School. We are in talks with our first founding schools. Pilot details are arranged directly with each school
 - Website: [edu.idoris.ai](https://edu.idoris.ai)
 
 ---
@@ -227,7 +227,7 @@ Dedicated to leveraging technology—spanning AI, blockchain, and digital public
 ### **Professional Experience**
 
 #### **Technical Leadership Roles**
-- **Founder, iDoris AI** (Present): Founder of an open-source Applied AI organization in Chiang Mai; building EDUAI, the flagship AI education product line for international schools
+- **Founder, iDoris AI** (Present): Founder of an open-source Applied AI organization in Chiang Mai; building EDUAI, its main product, for international schools
 - **Co-founder & CTO, SoulWallet** (2022 - 2023): Co-founded and led technical development of ERC-4337 smart contract wallet
   - Won first prize in Account Abstraction category at Ethereum Hackathon (October 2022)
   - Secured $2M funding with $20M valuation from Ethereum OGs including Vitalik Buterin

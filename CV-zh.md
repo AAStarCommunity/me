@@ -101,7 +101,7 @@
 - 网站：[idoris.ai](https://idoris.ai)
 - 咨询：[jason@idoris.ai](mailto:jason@idoris.ai)
 
-#### **EDUAI — iDoris AI 旗舰 AI 教育产品线**（至今）
+#### **EDUAI — iDoris AI 的主要产品**（至今）
 - 面向泰国及东南亚国际学校
 - 课程：标准四阶段“驾照”模型（T/L/P/B）
   - **Touching / 接触**（10 小时，L1 AI 学员许可证）：动手实践的 AI 素养基础与安全课堂使用
@@ -111,7 +111,7 @@
 - 核心主题：*Augment（增强）* — 人类设定方向，AI 提供杠杆
 - 对齐 UNESCO、OECD/EC AI Literacy 2026、IB、Cambridge、ISTE、泰国 IPST CS085 与泰国 PDPA
 - 面向学校的交付：必修教师认证培训（3–7 天）；合规与未成年人安全方案（泰国 PDPA 家长同意模板、学校 DPA、学校 AI 与学术诚信政策，以及未成年人安全护栏：PII 保护、不安全内容拦截/教师提醒、零数据保留路由、审计日志）；年度本地辅导与复盘支持
-- 当前阶段：**试点前**。正在招募泰国（清迈 / 曼谷）首批试点国际学校，计划于 2027 年初启动。已预约在 Lanna International School 举办外联工作坊
+- 当前阶段：**试点前**。已预约 Lanna International School 的一场工作坊，首批天使学校正在沟通确定中。试点具体安排与各学校直接沟通
 - 网站：[edu.idoris.ai](https://edu.idoris.ai)
 
 ---
@@ -228,7 +228,7 @@
 ### **工作经历**
 
 #### **技术领导角色**
-- **创始人，iDoris AI**（至今）：清迈开源应用型 AI 组织创始人；正在建设面向国际学校的旗舰 AI 教育产品线 EDUAI
+- **创始人，iDoris AI**（至今）：清迈开源应用型 AI 组织创始人；正在建设主要产品 EDUAI，面向国际学校
 - **联合创始人兼 CTO, SoulWallet** (2022 - 2023)：共同创立并领导 ERC-4337 智能合约钱包的技术开发
   - 获得以太坊黑客松账户抽象领域一等奖（2022 年 10 月）
   - 获得包括 Vitalik Buterin 在内的以太坊 OG 投资，融资 200 万美元，估值 2000 万美元
