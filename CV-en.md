@@ -93,10 +93,10 @@ Dedicated to leveraging technology—spanning AI, blockchain, and digital public
 ### **Current Ventures**
 
 #### **Founder, iDoris AI** (Present)
-- Open-source Applied AI organization: “The Organizational Brain” · Digital Public Goods · Apache 2.0
+- Applied AI organization helping people work better with AI; long-term research is open source (Apache 2.0)
 - Based in Chiang Mai; serving teams, communities, and organizations across Thailand and Southeast Asia
 - Practical four-stage applied AI delivery model: Discover → Enable → Implement → Operate
-- Technical ecosystem: **iDoris** (organizational brain and model gateway/tuning), **Agent24** (24/7 personal/org AI agent framework), and **Hyphae** (decentralized agent communication mesh)
+- Technical ecosystem: **iDoris** (model gateway/tuning), **Agent24** (24/7 personal/org AI agent framework), and **Hyphae** (decentralized agent communication mesh)
 - Website: [idoris.ai](https://idoris.ai)
 - Inquiries: [jason@idoris.ai](mailto:jason@idoris.ai)
 
