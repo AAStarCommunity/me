@@ -94,10 +94,10 @@
 ### **当前创业项目**
 
 #### **创始人，iDoris AI**（至今）
-- 开源应用型 AI 组织：“组织大脑” · 数字公共品 · Apache 2.0
+- 应用型 AI 组织，帮助人们更好地使用 AI；长期研究开源（Apache 2.0）
 - 总部位于清迈，服务泰国及东南亚的团队、社区与组织
 - 实用四阶段应用型 AI 交付模型：Discover（发现）→ Enable（赋能）→ Implement（实施）→ Operate（运营）
-- 技术生态：**iDoris**（组织大脑与模型网关/调优）、**Agent24**（7×24 个人/组织 AI 智能体框架）、**Hyphae**（去中心化智能体通信网格）
+- 技术生态：**iDoris**（模型网关/调优）、**Agent24**（7×24 个人/组织 AI 智能体框架）、**Hyphae**（去中心化智能体通信网格）
 - 网站：[idoris.ai](https://idoris.ai)
 - 咨询：[jason@idoris.ai](mailto:jason@idoris.ai)
 
