@@ -2,23 +2,22 @@
 // The name is 焦会峰. Rewrite those forms after translation, including
 // later mutations from the translate widget.
 (function () {
-  var pairs = [
-    ["焦慧峰", "焦会峰"],
-    ["焦惠峰", "焦会峰"],
-    ["慧峰", "焦会峰"],
-    ["惠峰", "焦会峰"],
-  ];
+  // Bare 慧峰/惠峰 is rewritten only when the previous character is not CJK,
+  // so other people's names such as 张慧峰 stay unchanged.
+  var BARE_GIVEN_NAME = /(^|[^\u3400-\u4dbf\u4e00-\u9fff\uf900-\ufaff])(慧峰|惠峰)/g;
 
   function fixString(value) {
     if (!value || value.indexOf("峰") === -1) return value;
-    var out = value;
-    for (var i = 0; i < pairs.length; i++) {
-      if (out.indexOf(pairs[i][0]) !== -1) {
-        out = out.split(pairs[i][0]).join(pairs[i][1]);
-      }
-    }
-    return out;
+    var out = value.split("焦慧峰").join("焦会峰").split("焦惠峰").join("焦会峰");
+    BARE_GIVEN_NAME.lastIndex = 0;
+    return out.replace(BARE_GIVEN_NAME, "$1焦会峰");
   }
+
+  if (typeof module === "object" && module.exports) {
+    module.exports = { fixString: fixString };
+  }
+
+  if (typeof document === "undefined") return;
 
   function skip(node) {
     var el = node.nodeType === 1 ? node : node.parentElement;
