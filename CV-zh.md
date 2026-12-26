@@ -111,7 +111,7 @@
 - 核心主题：*Augment（增强）* — 人类设定方向，AI 提供杠杆
 - 对齐 UNESCO、OECD/EC AI Literacy 2026、IB、Cambridge、ISTE、泰国 IPST CS085 与泰国 PDPA
 - 面向学校的交付：必修教师认证培训（3–7 天）；合规与未成年人安全方案（泰国 PDPA 家长同意模板、学校 DPA、学校 AI 与学术诚信政策，以及未成年人安全护栏：PII 保护、不安全内容拦截/教师提醒、零数据保留路由、审计日志）；年度本地辅导与复盘支持
-- 当前阶段：**试点前**。已预约 Lanna International School 的一场工作坊，首批天使学校正在沟通确定中。试点具体安排与各学校直接沟通
+- 当前阶段：**试点前**。已预约 Lanna International School 的一场工作坊（只是工作坊预约，不是签约学校），首批天使学校正在沟通确定中。试点具体安排与各学校直接沟通
 - 网站：[edu.idoris.ai](https://edu.idoris.ai)
 
 ---
