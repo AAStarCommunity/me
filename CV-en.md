@@ -110,7 +110,7 @@ Dedicated to leveraging technology—spanning AI, blockchain, and digital public
 - Core theme: *Augment* — humans set direction, AI provides leverage
 - Aligned with UNESCO, OECD/EC AI Literacy 2026, IB, Cambridge, ISTE, Thai IPST CS085, and Thai PDPA
 - School-ready delivery: mandatory teacher certification training (3–7 days); compliance and minor-safety package (Thai PDPA parental consent templates, school DPA, school AI and academic integrity policy, and minor-safe guardrails including PII protection, unsafe content blocking/teacher alerts, zero-data-retention routing, and audit logs); annual local coaching and review support
-- Current stage: **pre-pilot**. We have a workshop booked at Lanna International School. We are in talks with our first founding schools. Pilot details are arranged directly with each school
+- Current stage: **pre-pilot**. We have a workshop booked at Lanna International School (a workshop booking only; it is not a signed school). We are in talks with our first founding schools. Pilot details are arranged directly with each school
 - Website: [edu.idoris.ai](https://edu.idoris.ai)
 
 ---
